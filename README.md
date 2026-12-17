@@ -50,7 +50,7 @@ b_1&=\frac1{(2\pi)^4\,3^2\,2^{13}}\,,
 \end{aligned}
 ```
 
-so that $`b_1T_{M2}=\frac{\pi^2}{18432}\,\ell_p^6/(2\kappa_{11}^2)`$, and every coefficient in the files is in units of $`b_1T_{M2}`$, with unit weight on $`t_8t_8R^4`$. The pure-curvature part is $`t_8t_8R^4+\tfrac14E=t_8t_8R^4+4L_4=t_8t_8R^4-\tfrac1{4!}\epsilon_{11}\epsilon_{11}R^4`$, where $`E=\sum_{\sigma\in S_8}\operatorname{sgn}\sigma\,R^{a_{\sigma(1)}a_{\sigma(2)}}{}_{a_1a_2}\cdots R^{a_{\sigma(7)}a_{\sigma(8)}}{}_{a_7a_8}=16\,L_4`$ is the alternating product of four curvatures and $`L_4`$ the eight-derivative Lovelock density. The tensor $`t_8`$ is defined by its contraction with four antisymmetric matrices,
+so that $`b_1T_{M2}=\frac{\pi^2}{18432}\,\ell_p^6/(2\kappa_{11}^2)`$, and every coefficient in the files is in units of $`b_1T_{M2}`$, with unit weight on $`t_8t_8R^4`$. The pure-curvature part is $`t_8t_8R^4+\tfrac14E=t_8t_8R^4+4L_4=t_8t_8R^4-\tfrac1{4!}\epsilon_{11}\epsilon_{11}R^4`$, where $`E=\sum_{\sigma\in S_8}\text{sgn}\sigma\,R^{a_{\sigma(1)}a_{\sigma(2)}}{}_{a_1a_2}\cdots R^{a_{\sigma(7)}a_{\sigma(8)}}{}_{a_7a_8}=16\,L_4`$ is the alternating product of four curvatures and $`L_4`$ the eight-derivative Lovelock density. The tensor $`t_8`$ is defined by its contraction with four antisymmetric matrices,
 
 ```math
 \begin{aligned}
