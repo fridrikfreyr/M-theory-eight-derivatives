@@ -1,0 +1,6 @@
+# Python 3.9 or later. The setup (setup_action.py, scripts/action_input.py, ../tools/convention.py) needs only the
+# standard library. The shared modules and the checks need the packages below; the versions are those of the tested
+# environment (CPython 3.9.6), not minimum versions.
+numpy==2.0.2
+sympy==1.14.0
+mpmath==1.3.0

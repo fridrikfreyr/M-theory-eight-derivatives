@@ -1,0 +1,19 @@
+# operator  weight: S_8 = b_1 T_M2 int d^11x sqrt(-g) sum_op weight * op  (paper conventions;
+# the two Chern-Simons monomials together are -T_M2 int A_3 ^ X_8)
+t8t8R4     1
+E          1//4
+B32        1
+B33        1
+Lodd       1
+C_trR4     4
+C_trR2sq   -1
+G2R3       1
+g231       1
+g142       1
+g053       1
+g240       1
+g151       1
+g062       1
+g160       1
+g071       1
+g080       1

@@ -1,0 +1,42 @@
+# t8t8R4.txt -- t_8 t_8 R^4
+# class (n_R, n_G, n_nabla) = (4,0,0); 36 monomials; weight 1 (weights.txt); paper: appendix "The full eight-derivative action" (app:action), eq:W5-t8
+# Conventions of the paper: every monomial enters b_1 T_M2 int d^11x sqrt(-g) (...) with the weight of weights.txt;
+# R:abcd = R_abcd, G:abcd = G_abcd, D:abcde = nabla_a G_bcde, C:abc = A_abc, E:abcdefghijk = eps^{abcdefghijk}, the
+# tensor with eps_{01...10} = +sqrt(-g); each letter appears twice and is contracted with the inverse metric.
+# Coefficients p//q are exact.  tools/convention.py translates to the conventions of the derivation code.
+64             R:abef R:bcfg R:cdgh R:dahe
+64             R:abef R:bcgh R:cdfg R:dahe
+64             R:abef R:bche R:cdfg R:dagh
+-16            R:abef R:bcfe R:cdgh R:dahg
+-16            R:abef R:bcgh R:cdfe R:dahg
+-16            R:abef R:bcgh R:cdhg R:dafe
+64             R:abef R:cdfg R:bcgh R:dahe
+64             R:abef R:cdgh R:bcfg R:dahe
+64             R:abef R:cdhe R:bcfg R:dagh
+-16            R:abef R:cdfe R:bcgh R:dahg
+-16            R:abef R:cdgh R:bcfe R:dahg
+-16            R:abef R:cdgh R:bchg R:dafe
+64             R:abef R:dafg R:bcgh R:cdhe
+64             R:abef R:dagh R:bcfg R:cdhe
+64             R:abef R:dahe R:bcfg R:cdgh
+-16            R:abef R:dafe R:bcgh R:cdhg
+-16            R:abef R:dagh R:bcfe R:cdhg
+-16            R:abef R:dagh R:bchg R:cdfe
+-16            R:abef R:bafg R:cdgh R:dche
+-16            R:abef R:bagh R:cdfg R:dche
+-16            R:abef R:bahe R:cdfg R:dcgh
+4              R:abef R:bafe R:cdgh R:dchg
+4              R:abef R:bagh R:cdfe R:dchg
+4              R:abef R:bagh R:cdhg R:dcfe
+-16            R:abef R:cdfg R:bagh R:dche
+-16            R:abef R:cdgh R:bafg R:dche
+-16            R:abef R:cdhe R:bafg R:dcgh
+4              R:abef R:cdfe R:bagh R:dchg
+4              R:abef R:cdgh R:bafe R:dchg
+4              R:abef R:cdgh R:bahg R:dcfe
+-16            R:abef R:cdfg R:dcgh R:bahe
+-16            R:abef R:cdgh R:dcfg R:bahe
+-16            R:abef R:cdhe R:dcfg R:bagh
+4              R:abef R:cdfe R:dcgh R:bahg
+4              R:abef R:cdgh R:dcfe R:bahg
+4              R:abef R:cdgh R:dchg R:bafe

@@ -1,0 +1,31 @@
+# E.txt -- E, with (1/4) E = 4 L_4 = -(1/4!) eps_11 eps_11 R^4
+# class (n_R, n_G, n_nabla) = (4,0,0); 25 monomials; weight 1//4 (weights.txt); paper: appendix "The full eight-derivative action" (app:action), eq:W5-E
+# Conventions of the paper: every monomial enters b_1 T_M2 int d^11x sqrt(-g) (...) with the weight of weights.txt;
+# R:abcd = R_abcd, G:abcd = G_abcd, D:abcde = nabla_a G_bcde, C:abc = A_abc, E:abcdefghijk = eps^{abcdefghijk}, the
+# tensor with eps_{01...10} = +sqrt(-g); each letter appears twice and is contracted with the inverse metric.
+# Coefficients p//q are exact.  tools/convention.py translates to the conventions of the derivation code.
+16             R:abab R:cdcd R:efef R:ghgh
+-384           R:abab R:cdcd R:efeg R:fhgh
+96             R:abab R:cdcd R:efgh R:efgh
+1536           R:abab R:cdce R:dfeg R:fhgh
+-1024          R:abab R:cdce R:dffg R:ehgh
+-1536          R:abab R:cdce R:dfgh R:efgh
+128            R:abab R:cdef R:cdgh R:efgh
+-512           R:abab R:cdef R:cgeh R:dhfg
+768            R:abac R:bdcd R:efeg R:fhgh
+-384           R:abac R:bdcd R:efgh R:efgh
+-3072          R:abac R:bdce R:dfeg R:fhgh
+6144           R:abac R:bdce R:dffg R:ehgh
+3072           R:abac R:bdce R:dfgh R:efgh
+-1536          R:abac R:bdde R:cffg R:ehgh
+-3072          R:abac R:bdde R:cfgh R:efgh
+3072           R:abac R:bdef R:cdeg R:fhgh
+-1536          R:abac R:bdef R:cdgh R:efgh
+1536           R:abac R:bdef R:cgef R:dhgh
+6144           R:abac R:bdef R:cgeh R:dhfg
+48             R:abcd R:abcd R:efgh R:efgh
+-768           R:abcd R:abce R:dfgh R:efgh
+96             R:abcd R:abef R:cdgh R:efgh
+-1536          R:abcd R:abef R:cgeh R:dhfg
+768            R:abcd R:aecf R:bgdh R:egfh
+-1536          R:abcd R:aecf R:bgeh R:dgfh

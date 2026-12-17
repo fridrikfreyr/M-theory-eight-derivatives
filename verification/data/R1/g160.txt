@@ -1,0 +1,241 @@
+# Unit weight. U:abijkl = [nabla_a,nabla_b] G_ijkl. Sum all three parts.
+# explicit curvature
+                 -21/5  R:abcd G:efgh G:ijkl G:aefi G:cgjk G:blmn G:dhmn
+# commutators
+     -29769504919/2304  U:abdijm G:efgh G:eijk G:afgl G:bkln G:dhmn
+       907384879/17280  U:abbcmn G:efgh G:efij G:gikl G:ahkl G:cjmn
+        595165733/5760  U:abbcmn G:efgh G:efgi G:hjkl G:ajkl G:cimn
+         -90265193/432  U:abbcmn G:efgh G:efij G:gikl G:ahjk G:clmn
+        992307451/4320  U:abbcmn G:efgh G:efij G:ghkl G:aijk G:clmn
+       -516613879/4320  U:abbcmn G:efgh G:efgi G:hjkl G:aijk G:clmn
+          2121173/5760  U:abbcmn G:efgh G:efij G:gikl G:hjkl G:acmn
+        -13521389/2880  U:abbcmn G:efgh G:efgh G:ijkl G:aijk G:clmn
+     -97774032313/5760  U:abckln G:efgh G:ijkl G:aefm G:bgin G:chjm
+     -13775624813/2160  U:abcjkn G:efgh G:ijkl G:aefg G:chim G:blmn
+    -131315752759/8640  U:cdbefg G:efgh G:ijkl G:chim G:djkn G:blmn
+    125400631199/69120  U:cdbefg G:efgh G:ijkl G:cijm G:dkln G:bhmn
+      -1313240393/6480  U:abdijk G:efgh G:ijkl G:aefg G:blmn G:dhmn
+    123698368711/34560  U:cdbefg G:efgh G:ijkl G:chij G:bkmn G:dlmn
+      4159222813/12960  U:abdijk G:efgh G:ijkl G:aefg G:bhmn G:dlmn
+      56229211757/6912  U:cdbfgh G:efgh G:eijk G:cijl G:dkmn G:blmn
+        819697039/4320  U:abclmn G:efgh G:eijk G:afgi G:chjk G:blmn
+    79119063371/311040  U:abclmn G:efgh G:eijk G:afgh G:cijk G:blmn
+     13753177999/62208  U:abdijk G:efgh G:eijk G:afgh G:blmn G:dlmn
+        -38625553/2160  U:abclmn G:efgh G:efij G:agik G:chjk G:blmn
+      -2458367401/8640  U:abclmn G:efgh G:efij G:aghk G:cijk G:blmn
+        209091701/1440  U:abclmn G:efgh G:efgi G:ahjk G:cijk G:blmn
+      -203329223/34560  U:abclmn G:efgh G:efgh G:aijk G:blmn G:cijk
+      68963475631/5760  U:abdkln G:efgh G:ijkl G:aefi G:bgjm G:dhmn
+    -37319622923/23040  U:abdghn G:efgh G:ijkl G:aefi G:bjkm G:dlmn
+        3246593011/320  U:cdajkm G:efgh G:ijkl G:aefi G:cghn G:dlmn
+     -37848976037/2880  U:cdbefi G:efgh G:ijkl G:bjkm G:cghn G:dlmn
+     -57640508591/8640  U:cdbefg G:efgh G:ijkl G:bijm G:chkn G:dlmn
+     -22210194839/2304  U:abdijm G:efgh G:eijk G:afgl G:bhln G:dkmn
+       -9575581609/960  U:abcjmn G:efgh G:efij G:agkl G:bikm G:chln
+      26718116387/5760  U:abclmn G:efgh G:eijk G:afgi G:chjl G:bkmn
+          7127459/1920  U:abclmn G:efgh G:efij G:agik G:chjl G:bkmn
+     -11149199473/2880  U:abclmn G:efgh G:eijk G:afgh G:cijl G:bkmn
+      -3310999843/1440  U:abdijl G:efgh G:eijk G:afgh G:bkmn G:dlmn
+     -74220548273/6912  U:cdbfgh G:efgh G:eijk G:cijl G:bkmn G:dlmn
+         87325861/1280  U:abclmn G:efgh G:efij G:aghk G:cijl G:bkmn
+    111021662291/23040  U:abdijl G:efgh G:efij G:aghk G:bkmn G:dlmn
+      63528883871/5760  U:abclmn G:efgh G:efij G:agik G:chkl G:bjmn
+        2004302815/768  U:abclmn G:efgh G:efij G:aghk G:cikl G:bjmn
+     -18545162809/3840  U:cdajmn G:efgh G:efij G:aghk G:cikl G:dlmn
+        -133597029/320  U:abclmn G:efgh G:efgi G:ahjk G:cijl G:bkmn
+             950707/45  U:abclmn G:efgh G:efgi G:ahjk G:bilm G:cjkn
+    -29639413535/13824  U:abclmn G:efgh G:efij G:aghi G:cjkl G:bkmn
+         199174577/240  U:abbchj G:efgh G:efij G:klmn G:agik G:clmn
+    -67100406961/17280  U:abdlmn G:efgh G:efij G:klmn G:agik G:bdhj
+       6555494419/4320  U:cdadhj G:efgh G:efij G:klmn G:agik G:clmn
+           -90641779/5  U:abbchn G:efgh G:eijk G:flmn G:agil G:cjkm
+        1429354931/160  U:abbckn G:efgh G:eijk G:flmn G:agil G:chjm
+        -1239948911/90  U:abbckn G:efgh G:eijk G:flmn G:agij G:chlm
+   831581536013/207360  U:abdklm G:efgh G:efij G:klmn G:aghi G:bdjn
+       -6864103187/640  U:abbcgh G:efgh G:eijk G:flmn G:aijl G:ckmn
+       -3654071089/768  U:abbcij G:efgh G:efij G:klmn G:agkl G:chmn
+        506479699/4320  U:abbcgh G:efgh G:eijk G:flmn G:aijk G:clmn
+    -22447678571/25920  U:abdlmn G:efgh G:eijk G:flmn G:aijk G:bdgh
+    -26514330229/11520  U:abbcij G:efgh G:efij G:klmn G:aghk G:clmn
+       -595769837/3456  U:abdlmn G:efgh G:efij G:klmn G:aghk G:bdij
+     27416493469/34560  U:cdadij G:efgh G:efij G:klmn G:aghk G:clmn
+        3055203587/720  U:abbcmn G:efgh G:eijk G:flmn G:agij G:chkl
+        -855470843/120  U:cdadmn G:efgh G:eijk G:flmn G:agij G:chkl
+        5888893387/640  U:abbcmn G:efgh G:efij G:klmn G:agik G:chjl
+     -42019401673/5760  U:abbcmn G:efgh G:eijk G:flmn G:aghl G:cijk
+   -172332801191/17280  U:abdijk G:efgh G:eijk G:flmn G:aghl G:bdmn
+       3846332563/2880  U:cdadmn G:efgh G:eijk G:flmn G:aghl G:cijk
+     -55041801433/5760  U:abbcmn G:efgh G:eijk G:flmn G:aghi G:cjkl
+       -9066357503/576  U:cdadmn G:efgh G:eijk G:flmn G:aghi G:cjkl
+      25579332103/3840  U:abbcmn G:efgh G:efij G:klmn G:aghk G:cijl
+    -52533947227/34560  U:abbcmn G:efgh G:efij G:klmn G:aghi G:cjkl
+    153252801929/17280  U:cdadmn G:efgh G:efij G:klmn G:aghi G:cjkl
+        7908263953/640  U:abbclm G:efgh G:eijk G:film G:aghn G:cjkn
+      75755689493/5760  U:abbcij G:efgh G:efij G:gklm G:ahkn G:clmn
+        3593292527/720  U:cdadij G:efgh G:efij G:gklm G:ahkn G:clmn
+       -5626372981/960  U:abbclm G:efgh G:efij G:gklm G:ahkn G:cijn
+       -1781108581/640  U:cdadlm G:efgh G:efij G:gklm G:ahkn G:cijn
+          539323363/32  U:abbclm G:efgh G:efij G:gklm G:ahin G:cjkn
+        4690837337/192  U:cdadlm G:efgh G:efij G:gklm G:ahin G:cjkn
+     -11637649061/2880  U:abbclm G:efgh G:efgi G:jklm G:ahjn G:cikn
+      -4428259031/2880  U:abbckl G:efgh G:efij G:gikl G:ahmn G:cjmn
+        625486777/3840  U:abbckl G:efgh G:efij G:ghkl G:aimn G:cjmn
+        312239929/1440  U:abbckl G:efgh G:efgi G:hjkl G:aimn G:cjmn
+      -1752883903/1152  U:cdadkl G:efgh G:efgi G:hjkl G:aimn G:cjmn
+          22730607/640  U:abbckl G:efgh G:efgh G:ijkl G:aimn G:cjmn
+       -3076147133/480  U:cdadhn G:efgh G:efij G:gklm G:aikl G:cjmn
+        175958567/2880  U:cdadin G:efgh G:efgi G:jklm G:ajkl G:chmn
+      -2458883543/1728  U:cdbjkl G:efgh G:efgi G:jklm G:chmn G:bdin
+      11248641197/1920  U:cdadjn G:efgh G:efij G:gklm G:aikl G:chmn
+       -2248464241/384  U:cdadmn G:efgh G:efij G:gklm G:aikl G:chjn
+    -113922305207/5760  U:cdbikl G:efgh G:efij G:gklm G:chjn G:bdmn
+   -151487866729/17280  U:cdbklm G:efgh G:efij G:gklm G:cijn G:bdhn
+     -14324182901/3840  U:cdadhn G:efgh G:efij G:gklm G:aijk G:clmn
+         919394911/384  U:cdadmn G:efgh G:efij G:gklm G:ahkl G:cijn
+          -20618861/32  U:cdbklm G:efgh G:efij G:gklm G:chin G:bdjn
+        2026672689/640  U:cdadln G:efgh G:efij G:gikl G:ahjm G:ckmn
+      -1301252711/1920  U:cdadln G:efgh G:efij G:ghkl G:aijm G:ckmn
+        -135085573/240  U:cdadln G:efgh G:efgi G:hjkl G:aijm G:ckmn
+        106341313/5760  U:cdadln G:efgh G:efgh G:ijkl G:aijm G:ckmn
+        5090222737/960  U:abbcmn G:efgh G:efij G:gikl G:ahkm G:cjln
+         21441677/3840  U:abbcmn G:efgh G:efij G:ghkl G:aijm G:ckln
+      -9216465911/5760  U:abbcmn G:efgh G:efgi G:hjkl G:aijm G:ckln
+         168121843/960  U:cdadmn G:efgh G:efgi G:hjkl G:aijm G:ckln
+          -1427647/384  U:cdadmn G:efgh G:efij G:gikl G:ahkl G:cjmn
+            14237/2880  U:cdadmn G:efgh G:efgi G:hjkl G:ajkl G:cimn
+       8132402077/8640  U:cdbjkl G:efgh G:efgi G:hjkl G:cimn G:bdmn
+           -1131323/12  U:cdadmn G:efgh G:efij G:gikl G:ahjk G:clmn
+           5804159/960  U:cdadmn G:efgh G:efij G:ghkl G:aijk G:clmn
+   -197661336079/34560  U:cdbefg G:efgh G:ijkl G:bhim G:cjkn G:dlmn
+       8448995171/2304  U:cdbfgh G:efgh G:eijk G:bijl G:ckmn G:dlmn
+    -23141968399/23040  U:cdbefg G:efgh G:ijkl G:bhij G:ckmn G:dlmn
+        -26169491/5760  U:abclmn G:efgh G:efgh G:aijk G:bijl G:ckmn
+    -49005364439/34560  U:cdalmn G:efgh G:efij G:klmn G:agik G:cdhj
+     -13198445209/1280  U:cdaklm G:efgh G:eijk G:flmn G:agij G:cdhn
+     -62489468359/5760  U:cdbgij G:efgh G:eijk G:flmn G:bklm G:cdhn
+       -2431590257/480  U:cdaijk G:efgh G:eijk G:flmn G:aglm G:cdhn
+     16337585011/12960  U:cdaklm G:efgh G:efij G:klmn G:aghi G:cdjn
+       -2412324769/960  U:cdakln G:efgh G:efij G:gklm G:aijn G:cdhm
+     -16419522821/5760  U:cdakln G:efgh G:efij G:gklm G:ahin G:cdjm
+       -1582462621/768  U:cdakln G:efgh G:efgi G:jklm G:ahjn G:cdim
+     11234257831/11520  U:cdakmn G:efgh G:efij G:ghkl G:aimn G:cdjl
+     -8960170133/17280  U:cdakmn G:efgh G:efgi G:hjkl G:ajmn G:cdil
+    -28872970399/41472  U:cdalmn G:efgh G:eijk G:flmn G:aijk G:cdgh
+         -22916059/960  U:cdalmn G:efgh G:efij G:klmn G:aghk G:cdij
+   -118352355257/34560  U:cdaijk G:efgh G:eijk G:flmn G:aghl G:cdmn
+       9158563831/3840  U:cdajkn G:efgh G:eijk G:film G:aghn G:cdlm
+   -14961906137/207360  U:cdajmn G:efgh G:efgi G:hjkl G:aimn G:cdkl
+         31137179/7680  U:cdajmn G:efgh G:efgh G:ijkl G:aimn G:cdkl
+      -11011507489/960  U:abchln G:efgh G:ijkl G:aeim G:bfjn G:cgkm
+      -2443968947/1280  U:abcklm G:efgh G:ijkl G:aefm G:bijn G:cghn
+         961777777/480  U:cdaijn G:efgh G:ijkl G:aefm G:cgkm G:dhln
+     -15331680337/5760  U:abckln G:efgh G:ijkl G:aefm G:bijn G:cghm
+       -3588118441/576  U:abcklm G:efgh G:ijkl G:aefm G:bgin G:chjn
+        -1299741599/80  U:abdhjm G:efgh G:ijkl G:aefm G:bgin G:dkln
+        -798877243/288  U:abckln G:efgh G:ijkl G:aefm G:bghn G:cijm
+       -9496581411/640  U:cdalmn G:efgh G:ijkl G:aefi G:cgjm G:dhkn
+       -1706333813/180  U:abcjkn G:efgh G:ijkl G:aefi G:cghm G:blmn
+        -406133301/320  U:abdghm G:efgh G:ijkl G:aefi G:djkn G:blmn
+    -48676201213/11520  U:cdbefi G:efgh G:ijkl G:cghm G:djkn G:blmn
+       -4375713029/320  U:abckln G:efgh G:ijkl G:aefi G:cgjm G:bhmn
+     -80797174457/5760  U:cdbefi G:efgh G:ijkl G:cgjm G:dkln G:bhmn
+     -8177621033/13824  U:abckln G:efgh G:ijkl G:aefg G:cijm G:bhmn
+        4423318393/320  U:abdijm G:efgh G:eijk G:afgl G:bkmn G:dhln
+       -1941176351/320  U:cdajmn G:efgh G:eijk G:afgl G:chim G:dkln
+         -591276859/90  U:cdbfgl G:efgh G:eijk G:chim G:bjmn G:dkln
+      42868003661/1440  U:abdijm G:efgh G:eijk G:afgl G:bhmn G:dkln
+      -7045182491/1920  U:abchmn G:efgh G:ijkl G:aefi G:cgjk G:blmn
+       -2028864121/640  U:abclmn G:efgh G:ijkl G:aefi G:cghj G:bkmn
+      -6218707987/2304  U:abclmn G:efgh G:ijkl G:aefi G:cgjk G:bhmn
+     -22307341879/3840  U:abdgjk G:efgh G:ijkl G:aefi G:bhmn G:dlmn
+        4739455417/960  U:abchmn G:efgh G:eijk G:afgl G:cijl G:bkmn
+       6353297219/1280  U:abdijl G:efgh G:eijk G:afgl G:bkmn G:dhmn
+       14014597587/640  U:abckmn G:efgh G:eijk G:afgl G:chil G:bjmn
+         -571672817/80  U:cdajmn G:efgh G:eijk G:afgl G:chil G:dkmn
+       14351721697/720  U:cdbfgl G:efgh G:eijk G:chil G:bjmn G:dkmn
+      37472301809/5760  U:cdbghk G:efgh G:efij G:cikl G:djmn G:blmn
+      20249224337/3840  U:abckmn G:efgh G:efij G:aghk G:cijl G:blmn
+        -180404813/240  U:abckmn G:efgh G:efgi G:ahjk G:cijl G:blmn
+       581197103/11520  U:abckmn G:efgh G:efgh G:aijk G:blmn G:cijl
+     137229763343/5760  U:cdbefi G:efgh G:ijkl G:bgjm G:ckln G:dhmn
+      -9575608273/2880  U:cdaijm G:efgh G:ijkl G:aefg G:chkn G:dlmn
+      -18482892445/576  U:abckmn G:efgh G:eijk G:afil G:cgjm G:bhln
+    -84421654043/11520  U:abckmn G:efgh G:eijk G:afgl G:cijm G:bhln
+       -2155137383/960  U:abclmn G:efgh G:eijk G:afgl G:bhim G:cjkn
+         340594987/180  U:abckmn G:efgh G:efij G:agik G:bhlm G:cjln
+          201585923/80  U:cdakmn G:efgh G:eijk G:afgi G:chjl G:dlmn
+        -336879581/720  U:cdakmn G:efgh G:eijk G:afgh G:cijl G:dlmn
+           90060143/40  U:cdakmn G:efgh G:efij G:aghi G:cjkl G:dlmn
+       5394707047/2880  U:abbchn G:efgh G:eijk G:flmn G:agij G:cklm
+       -2260500299/320  U:cdbikl G:efgh G:efij G:gklm G:cjmn G:bdhn
+      -7735472621/2880  U:cdadjn G:efgh G:efij G:gklm G:aklm G:chin
+        2070189547/480  U:cdadmn G:efgh G:eijk G:film G:aghj G:ckln
+        -771948293/240  U:cdadjn G:efgh G:efij G:gklm G:ahkl G:cimn
+       -2474747273/480  U:cdadmn G:efgh G:efij G:gklm G:aijk G:chln
+       -1728155083/320  U:cdajkm G:efgh G:eijk G:flmn G:agil G:cdhn
+       5144619113/3840  U:cdailm G:efgh G:efij G:klmn G:aghk G:cdjn
+        -229146799/360  U:abchkn G:efgh G:ijkl G:aefi G:cgjm G:blmn
+# Ricci correction
+      -907384879/17280  R:abbd G:efgh G:efij G:gikl G:ahkl G:cjmn G:dcmn
+       -595165733/5760  R:abbd G:efgh G:efgi G:hjkl G:ajkl G:cimn G:dcmn
+          90265193/432  R:abbd G:efgh G:efij G:gikl G:ahjk G:clmn G:dcmn
+       -992307451/4320  R:abbd G:efgh G:efij G:ghkl G:aijk G:clmn G:dcmn
+        516613879/4320  R:abbd G:efgh G:efgi G:hjkl G:aijk G:clmn G:dcmn
+         -2121173/5760  R:abbd G:efgh G:efij G:gikl G:hjkl G:acmn G:dcmn
+         13521389/2880  R:abbd G:efgh G:efgh G:ijkl G:aijk G:clmn G:dcmn
+        -199174577/240  R:abbd G:efgh G:efij G:klmn G:agik G:clmn G:dchj
+      -6555494419/4320  R:cddb G:efgh G:efij G:klmn G:agik G:clmn G:abhj
+            90641779/5  R:abbd G:efgh G:eijk G:flmn G:agil G:cjkm G:dchn
+       -1429354931/160  R:abbd G:efgh G:eijk G:flmn G:agil G:chjm G:dckn
+         1239948911/90  R:abbd G:efgh G:eijk G:flmn G:agij G:chlm G:dckn
+        6864103187/640  R:abbd G:efgh G:eijk G:flmn G:aijl G:ckmn G:dcgh
+        3654071089/768  R:abbd G:efgh G:efij G:klmn G:agkl G:chmn G:dcij
+       -506479699/4320  R:abbd G:efgh G:eijk G:flmn G:aijk G:clmn G:dcgh
+     26514330229/11520  R:abbd G:efgh G:efij G:klmn G:aghk G:clmn G:dcij
+    -27416493469/34560  R:cddb G:efgh G:efij G:klmn G:aghk G:clmn G:abij
+       -3055203587/720  R:abbd G:efgh G:eijk G:flmn G:agij G:chkl G:dcmn
+         855470843/120  R:cddb G:efgh G:eijk G:flmn G:agij G:chkl G:abmn
+       -5888893387/640  R:abbd G:efgh G:efij G:klmn G:agik G:chjl G:dcmn
+      42019401673/5760  R:abbd G:efgh G:eijk G:flmn G:aghl G:cijk G:dcmn
+      -3846332563/2880  R:cddb G:efgh G:eijk G:flmn G:aghl G:cijk G:abmn
+      55041801433/5760  R:abbd G:efgh G:eijk G:flmn G:aghi G:cjkl G:dcmn
+        9066357503/576  R:cddb G:efgh G:eijk G:flmn G:aghi G:cjkl G:abmn
+     -25579332103/3840  R:abbd G:efgh G:efij G:klmn G:aghk G:cijl G:dcmn
+     52533947227/34560  R:abbd G:efgh G:efij G:klmn G:aghi G:cjkl G:dcmn
+   -153252801929/17280  R:cddb G:efgh G:efij G:klmn G:aghi G:cjkl G:abmn
+       -7908263953/640  R:abbd G:efgh G:eijk G:film G:aghn G:cjkn G:dclm
+     -75755689493/5760  R:abbd G:efgh G:efij G:gklm G:ahkn G:clmn G:dcij
+       -3593292527/720  R:cddb G:efgh G:efij G:gklm G:ahkn G:clmn G:abij
+        5626372981/960  R:abbd G:efgh G:efij G:gklm G:ahkn G:cijn G:dclm
+        1781108581/640  R:cddb G:efgh G:efij G:gklm G:ahkn G:cijn G:ablm
+         -539323363/32  R:abbd G:efgh G:efij G:gklm G:ahin G:cjkn G:dclm
+       -4690837337/192  R:cddb G:efgh G:efij G:gklm G:ahin G:cjkn G:ablm
+      11637649061/2880  R:abbd G:efgh G:efgi G:jklm G:ahjn G:cikn G:dclm
+       4428259031/2880  R:abbd G:efgh G:efij G:gikl G:ahmn G:cjmn G:dckl
+       -625486777/3840  R:abbd G:efgh G:efij G:ghkl G:aimn G:cjmn G:dckl
+       -312239929/1440  R:abbd G:efgh G:efgi G:hjkl G:aimn G:cjmn G:dckl
+       1752883903/1152  R:cddb G:efgh G:efgi G:hjkl G:aimn G:cjmn G:abkl
+         -22730607/640  R:abbd G:efgh G:efgh G:ijkl G:aimn G:cjmn G:dckl
+        3076147133/480  R:cddb G:efgh G:efij G:gklm G:aikl G:cjmn G:abhn
+       -175958567/2880  R:cddb G:efgh G:efgi G:jklm G:ajkl G:chmn G:abin
+     -11248641197/1920  R:cddb G:efgh G:efij G:gklm G:aikl G:chmn G:abjn
+        2248464241/384  R:cddb G:efgh G:efij G:gklm G:aikl G:chjn G:abmn
+      14324182901/3840  R:cddb G:efgh G:efij G:gklm G:aijk G:clmn G:abhn
+        -919394911/384  R:cddb G:efgh G:efij G:gklm G:ahkl G:cijn G:abmn
+       -2026672689/640  R:cddb G:efgh G:efij G:gikl G:ahjm G:ckmn G:abln
+       1301252711/1920  R:cddb G:efgh G:efij G:ghkl G:aijm G:ckmn G:abln
+         135085573/240  R:cddb G:efgh G:efgi G:hjkl G:aijm G:ckmn G:abln
+       -106341313/5760  R:cddb G:efgh G:efgh G:ijkl G:aijm G:ckmn G:abln
+       -5090222737/960  R:abbd G:efgh G:efij G:gikl G:ahkm G:cjln G:dcmn
+        -21441677/3840  R:abbd G:efgh G:efij G:ghkl G:aijm G:ckln G:dcmn
+       9216465911/5760  R:abbd G:efgh G:efgi G:hjkl G:aijm G:ckln G:dcmn
+        -168121843/960  R:cddb G:efgh G:efgi G:hjkl G:aijm G:ckln G:abmn
+           1427647/384  R:cddb G:efgh G:efij G:gikl G:ahkl G:cjmn G:abmn
+           -14237/2880  R:cddb G:efgh G:efgi G:hjkl G:ajkl G:cimn G:abmn
+            1131323/12  R:cddb G:efgh G:efij G:gikl G:ahjk G:clmn G:abmn
+          -5804159/960  R:cddb G:efgh G:efij G:ghkl G:aijk G:clmn G:abmn
+      -5394707047/2880  R:abbd G:efgh G:eijk G:flmn G:agij G:cklm G:dchn
+       7735472621/2880  R:cddb G:efgh G:efij G:gklm G:aklm G:chin G:abjn
+       -2070189547/480  R:cddb G:efgh G:eijk G:film G:aghj G:ckln G:abmn
+         771948293/240  R:cddb G:efgh G:efij G:gklm G:ahkl G:cimn G:abjn
+        2474747273/480  R:cddb G:efgh G:efij G:gklm G:aijk G:chln G:abmn

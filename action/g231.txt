@@ -1,0 +1,47 @@
+# g231.txt -- L_(2,3,1)
+# class (n_R, n_G, n_nabla) = (2,3,1); 41 monomials; weight 1 (weights.txt); paper: appendix "The full eight-derivative action" (app:action), eq:W5-L231
+# Conventions of the paper: every monomial enters b_1 T_M2 int d^11x sqrt(-g) (...) with the weight of weights.txt;
+# R:abcd = R_abcd, G:abcd = G_abcd, D:abcde = nabla_a G_bcde, C:abc = A_abc, E:abcdefghijk = eps^{abcdefghijk}, the
+# tensor with eps_{01...10} = +sqrt(-g); each letter appears twice and is contracted with the inverse metric.
+# Coefficients p//q are exact.  tools/convention.py translates to the conventions of the derivation code.
+16             E:abcdefghijk R:mblk R:aonf G:cjdp G:ghom D:lnpie
+8//3           E:abcdefghijk R:pnmg R:lbmc G:kdoi G:alje D:pnfho
+-76            E:abcdefghijk R:dpim R:pkfn G:jlco G:olhm D:gebna
+56             E:abcdefghijk R:npjc R:lfog G:deoi G:pamb D:klhnm
+-2             E:abcdefghijk R:jodm R:clnp G:ipnm G:gbfh D:loaek
+56//3          E:abcdefghijk R:plod R:bmap G:lnof G:inkh D:jecmg
+4//3           E:abcdefghijk R:opfl R:bomg G:canp G:nhke D:lidjm
+2              E:abcdefghijk R:mfla R:jnod G:igbc G:pknm D:loehp
+86             E:abcdefghijk R:pkog R:ablo G:hmec G:dpjn D:filnm
+96             E:abcdefghijk R:peni R:cpjo G:glnm G:kdom D:fblha
+43//2          E:abcdefghijk R:pojd R:kcol G:amil G:ngbf D:phenm
+9//2           E:abcdefghijk R:lpni R:gnep G:kfdb G:omah D:olmjc
+-36            E:abcdefghijk R:ocfl R:nbgl G:apjm G:pioe D:khndm
+14             E:abcdefghijk R:omhb R:anlc G:ldpj G:poef D:nkmig
+6              E:abcdefghijk R:inoh R:loep G:fcml G:jkgd D:bpamn
+-6             E:abcdefghijk R:lneo R:dmjp G:kgac G:mopl D:bfihn
+8//3           E:abcdefghijk R:nokf R:lbon G:jepd G:mpai D:mhlgc
+-5             E:abcdefghijk R:ople R:mgnd G:bpmk G:ahfi D:ljnco
+2//9           E:abcdefghijk R:lpom R:pnmh G:dafc G:kjbl D:ognie
+-24            E:abcdefghijk R:hlme R:odnj G:mcpl G:kpgn D:fboia
+-8             E:abcdefghijk R:joam R:bdlp G:egfm G:lpnk D:cohni
+6              E:abcdefghijk R:hjlm R:ilne G:fpmb G:coak D:pgndo
+-17            E:abcdefghijk R:dpjm R:mlha G:ibon G:pkec D:logfn
+-1             E:abcdefghijk R:pnka R:pnfe G:mdol G:oblj D:imgch
+44//3          E:abcdefghijk R:plod R:flpn G:ehmn G:mkai D:gbojc
+-6             E:abcdefghijk R:lhon R:gkpm G:efln G:mibj D:ocpda
+-12            E:abcdefghijk R:fola R:mcpl G:kbem G:jpnh D:gnoid
+24             E:abcdefghijk R:dolb R:nplh G:pmic G:nokg D:jmfae
+-2             E:abcdefghijk R:mjpn R:bnop G:egda G:lmoh D:cfilk
+-16//3         E:abcdefghijk R:pcml R:hdpo G:bnko G:jign D:melfa
+12             E:abcdefghijk R:hplm R:npjo G:fceo G:badl D:ikmng
+12             E:abcdefghijk R:kndo R:cjpl G:heam G:ilfg D:obpnm
+-4             E:abcdefghijk R:pofj R:lhnk G:lonm G:ibdg D:pemac
+-2             E:abcdefghijk R:lnom R:anjp G:pdbm G:hiof D:lgcke
+-10            E:abcdefghijk R:noab R:jple G:hmpn G:ilok D:cmdgf
+-30            E:abcdefghijk R:kmlo R:fanp G:meoj G:cnhi D:bdgpl
+2              E:abcdefghijk R:loji R:mnop G:kcfm G:dhla D:gpenb
+4              E:abcdefghijk R:pmal R:cmgn G:kieh G:fbol D:jdopn
+4//3           E:abcdefghijk R:npom R:cplo G:fjli G:dngk D:amebh
+1//2           E:abcdefghijk R:ogjp R:kpml G:foen G:hdbc D:nalmi
+2              E:abcdefghijk R:olhp R:dfom G:gnjp G:amkc D:neibl

@@ -1,0 +1,159 @@
+# Unit weight. U:abijkl = [nabla_a,nabla_b] G_ijkl. Sum all three parts.
+# explicit curvature
+                  3/32  R:abcd R:abcd G:efgh G:efgh G:ijkl G:ijkl
+                  -1/9  R:abcd R:abcd G:efgh G:efgi G:hjkl G:ijkl
+                   1/2  R:abcd R:abcd G:efgh G:efij G:gikl G:hjkl
+                  -1/2  R:abcd R:abce G:fghi G:fghi G:djkl G:ejkl
+                  65/9  R:abcd R:abce G:fghi G:fjkl G:dghi G:ejkl
+                 -26/3  R:abcd R:abce G:fghi G:fghj G:dikl G:ejkl
+                    14  R:abcd R:abce G:fghi G:fgjk G:dhil G:ejkl
+                    10  R:abcd R:abce G:fghi G:fjkl G:dghj G:eikl
+                   -28  R:abcd R:abce G:fghi G:fgjk G:dhjl G:eikl
+                -13/12  R:abcd R:abef G:ghij G:ghij G:cdkl G:efkl
+                   -35  R:abcd R:abef G:ghij G:cghi G:djkl G:efkl
+                  19/2  R:abcd R:abef G:ghij G:ghkl G:cdij G:efkl
+                    13  R:abcd R:abef G:ghij G:ghkl G:ceij G:dfkl
+                   -55  R:abcd R:abef G:cghi G:djkl G:eghj G:fikl
+                 -91/2  R:abcd R:abef G:ghij G:cghk G:dijl G:efkl
+                    20  R:abcd R:abef G:ghij G:ghkl G:cijk G:defl
+                    52  R:abcd R:aecf G:bghi G:dghj G:eikl G:fjkl
+# commutators
+                -488/3  U:cdacij R:efgh G:aijk G:efkl G:dghl
+                   -92  U:aeghik R:abcd G:chij G:bejl G:dgkl
+                 -83/3  U:effgkl R:abcd G:abij G:cdij G:egkl
+                 490/3  U:effgkl R:abcd G:abij G:ceij G:dgkl
+                 388/3  U:aeefkl R:abcd G:bhij G:fhkl G:cdij
+                 352/3  U:aeefkl R:abcd G:bhij G:chij G:dfkl
+                     8  U:cdbijk R:efgh G:ijkl G:befl G:cdgh
+                -256/3  U:cdaijl R:efgh G:aijk G:cefk G:dghl
+                    96  U:abdijk R:efgh G:aijk G:befl G:dghl
+                    28  U:abbdil R:efgh G:aijk G:efjl G:dghk
+                    12  U:cdacil R:efgh G:aijk G:efjl G:dghk
+                  -236  U:abcghl R:efgh G:aijk G:efij G:bckl
+                    78  U:abbdkl R:efgh G:aijk G:efij G:dghl
+                   271  U:cdackl R:efgh G:aijk G:efij G:dghl
+                   192  U:cdbijk R:efgh G:efij G:bckl G:dghl
+                    60  U:abbdij R:efgh G:aijk G:efkl G:dghl
+                  -376  U:abcghl R:efgh G:ijkl G:aeij G:bcfk
+                  -280  U:ghfijl R:abcd G:aijk G:bcfl G:dghk
+                   108  U:cdacfk R:efgh G:aijk G:eijl G:dghl
+                   412  U:cdbijk R:efgh G:eijl G:bcfk G:dghl
+                    42  U:abcghl R:efgh G:aijk G:eijk G:bcfl
+                    -6  U:abbdfl R:efgh G:aijk G:eijk G:dghl
+                   744  U:cdbijk R:efgh G:eijk G:bcfl G:dghl
+                  -840  U:ghfijk R:abcd G:aijk G:bcfl G:dghl
+                   196  U:abcghl R:efgh G:aijk G:beij G:cfkl
+                1142/3  U:cdaeij R:efgh G:aijk G:cfkl G:dghl
+                  -844  U:ghbfij R:abcd G:aijk G:cfkl G:dghl
+                 364/3  U:cdaeij R:efgh G:aijk G:ghkl G:cdfl
+                  -357  U:efcdgl R:abcd G:aijk G:efij G:bgkl
+                 -58/3  U:abcfkl R:efgh G:abij G:cekl G:ghij
+                    14  U:cdacek R:aefg G:hijk G:hijl G:dfgl
+                  11/3  U:abcfgl R:aefg G:hijk G:hijk G:bcel
+                  -2/3  U:abbdel R:aefg G:hijk G:hijk G:dfgl
+                  -7/3  U:cdacel R:aefg G:hijk G:hijk G:dfgl
+                 199/3  U:abcfgl R:aefg G:hijk G:bhij G:cekl
+                     8  U:abcfgk R:aefg G:hijk G:chil G:bejl
+                   -88  U:abdhil R:aefg G:hijk G:bejl G:dfgk
+                   -54  U:abcfgl R:aefg G:hijk G:chil G:bejk
+                  -190  U:abdhil R:aefg G:hijk G:bejk G:dfgl
+                -808/3  U:abdhij R:aefg G:hijk G:bekl G:dfgl
+                   102  U:abcfgl R:aefg G:bhij G:ehik G:cjkl
+                   388  U:aeefkl R:abcd G:hijk G:cdhi G:bfjl
+                   120  U:cdafhi R:aefg G:hijk G:cdjl G:egkl
+                 274/3  U:abcekl R:aefg G:bhij G:chkl G:fgij
+                -266/3  U:abdhkl R:aefg G:bhij G:dekl G:fgij
+                   418  U:abdhik R:aefg G:bhij G:dekl G:fgjl
+                 -32/3  U:abchkl R:abef G:ghij G:cgkl G:efij
+                  10/3  U:abchkl R:efgh G:aeij G:bfij G:cgkl
+                  40/9  U:abcgkl R:aefg G:bhij G:ehij G:cfkl
+                  -112  U:abdhij R:aefg G:fhkl G:beij G:dgkl
+                  -312  U:abcgjl R:aefg G:chij G:fhkl G:beik
+                 35/18  U:abcfkl R:abef G:ghij G:ghij G:cekl
+                 122/3  U:abdghi R:abef G:ghij G:ejkl G:dfkl
+                  19/3  U:abdekl R:abcd G:ghij G:cghi G:ejkl
+                 -20/9  U:abfjkl R:abcd G:ghij G:cghi G:dfkl
+                  -212  U:abdghk R:abef G:ghij G:eijl G:dfkl
+                  -122  U:cdaghi R:aecf G:ghij G:fjkl G:dekl
+                  40/9  U:abcghi R:aecf G:bghi G:ejkl G:fjkl
+                 614/3  U:abbcgh R:efgh G:ijkl G:aijk G:cefl
+                  -208  U:efcdfg R:abcd G:ijkl G:aijk G:begl
+                  -317  U:efcdfg R:abcd G:ijkl G:abij G:egkl
+                  -152  U:abbcgh R:efgh G:aijk G:cijl G:efkl
+                  -508  U:efehij R:abcd G:aijk G:bckl G:dfhl
+                  -563  U:efcdfg R:abcd G:ijkl G:aeij G:bgkl
+                   512  U:efcdfg R:abcd G:aijk G:eijl G:bgkl
+                     8  U:ghcdeh R:abcd G:aijk G:eijl G:bgkl
+                 -1572  U:ghegjl R:abcd G:aijk G:beil G:cdhk
+                  -464  U:efehij R:abcd G:aijk G:bfkl G:cdhl
+                    74  U:aeefkl R:abcd G:bhij G:fhik G:cdjl
+                 -1040  U:cdadfk R:efgh G:aijk G:ceil G:ghjl
+                  1824  U:efdfgk R:abcd G:aijk G:beil G:cgjl
+                   288  U:aecdef R:abcd G:hijk G:bhil G:fjkl
+                   176  U:abbdhi R:aefg G:hijk G:dejl G:fgkl
+                    -2  U:abbcel R:aefg G:hijk G:chil G:fgjk
+                    -4  U:abbcek R:aefg G:hijk G:chil G:fgjl
+                   375  U:aeebkl R:abcd G:ghij G:cghk G:dijl
+                 236/3  U:aeghkl R:abcd G:bhij G:ceij G:dgkl
+                   -14  U:abcghl R:efgh G:ijkl G:abij G:cefk
+                   358  U:cdafkl R:efgh G:ijkl G:aeij G:cdgh
+                  -312  U:cdbeij R:efgh G:ijkl G:bcfk G:dghl
+                   240  U:abbdfl R:efgh G:aijk G:eijl G:dghk
+                  -312  U:abcghk R:efgh G:aijk G:beil G:cfjl
+                 -32/3  U:abcfgl R:aefg G:hijk G:hijl G:bcek
+                 -76/3  U:abbdek R:aefg G:hijk G:hijl G:dfgl
+                  -200  U:abcfgl R:aefg G:hijk G:bhil G:cejk
+                   528  U:aebghi R:abcd G:hijk G:cdjl G:egkl
+                  -158  U:abchkl R:efgh G:aeij G:bfkl G:cgij
+                   -56  U:abchjl R:efgh G:aeij G:bfkl G:cgik
+                   168  U:abchkl R:efgh G:aeij G:bfik G:cgjl
+                   314  U:abcgkl R:aefg G:bhij G:ehkl G:cfij
+                  -164  U:abdfij R:aefg G:bhij G:ehkl G:dgkl
+                  -282  U:abcgkl R:aefg G:bhij G:ehik G:cfjl
+                  -676  U:abdfjl R:aefg G:bhij G:ehik G:dgkl
+                  -888  U:abdfhi R:aefg G:hijk G:bgjl G:dekl
+                  -220  U:aedfij R:abcd G:bhij G:fhkl G:cekl
+                  -820  U:abcgjl R:aefg G:bhij G:fhik G:cekl
+                   588  U:cdahij R:aefg G:fhik G:cekl G:dgjl
+                    14  U:abcfkl R:abef G:ghij G:ghkl G:ceij
+                   100  U:abcfjl R:abef G:ghij G:ghkl G:ceik
+                -106/3  U:abcfkl R:abef G:ghij G:ghik G:cejl
+                    18  U:abcfij R:abef G:ghij G:cgkl G:ehkl
+                   -32  U:abcgjl R:aefg G:bhij G:ehkl G:cfik
+# Ricci correction
+                 488/3  R:cdcb R:efgh G:aijk G:abij G:efkl G:dghl
+                  83/3  R:effh R:abcd G:abij G:cdij G:egkl G:hgkl
+                -490/3  R:effh R:abcd G:abij G:ceij G:dgkl G:hgkl
+                -388/3  R:aeeg R:abcd G:bhij G:fhkl G:cdij G:gfkl
+                -352/3  R:aeeg R:abcd G:bhij G:chij G:dfkl G:gfkl
+                   -28  R:abbc R:efgh G:aijk G:cdil G:efjl G:dghk
+                   -12  R:cdcb R:efgh G:aijk G:abil G:efjl G:dghk
+                   -78  R:abbc R:efgh G:aijk G:efij G:cdkl G:dghl
+                  -271  R:cdcb R:efgh G:aijk G:efij G:abkl G:dghl
+                   -60  R:abbc R:efgh G:aijk G:cdij G:efkl G:dghl
+                  -108  R:cdcb R:efgh G:aijk G:eijl G:abfk G:dghl
+                     6  R:abbc R:efgh G:aijk G:eijk G:cdfl G:dghl
+                   -14  R:cdcb R:aefg G:hijk G:hijl G:abek G:dfgl
+                   2/3  R:abbc R:aefg G:hijk G:hijk G:cdel G:dfgl
+                   7/3  R:cdcb R:aefg G:hijk G:hijk G:abel G:dfgl
+                  -388  R:aeeg R:abcd G:hijk G:cdhi G:bfjl G:gfkl
+                -614/3  R:abbd R:efgh G:ijkl G:aijk G:cefl G:dcgh
+                   208  R:effh R:abcd G:ijkl G:aijk G:begl G:cdhg
+                   317  R:effh R:abcd G:ijkl G:abij G:egkl G:cdhg
+                   152  R:abbd R:efgh G:aijk G:cijl G:efkl G:dcgh
+                   508  R:efeg R:abcd G:aijk G:ghij G:bckl G:dfhl
+                   563  R:effh R:abcd G:ijkl G:aeij G:bgkl G:cdhg
+                  -512  R:effh R:abcd G:aijk G:eijl G:bgkl G:cdhg
+                    -8  R:ghhf R:abcd G:aijk G:eijl G:bgkl G:cdef
+                  1572  R:ghgf R:abcd G:aijk G:beil G:efjl G:cdhk
+                   464  R:efeg R:abcd G:aijk G:ghij G:bfkl G:cdhl
+                   -74  R:aeeg R:abcd G:bhij G:fhik G:cdjl G:gfkl
+                  1040  R:cddb R:efgh G:aijk G:ceil G:ghjl G:abfk
+                 -1824  R:effh R:abcd G:aijk G:beil G:cgjl G:dhgk
+                  -288  R:aeeg R:abcd G:hijk G:bhil G:fjkl G:cdgf
+                  -176  R:abbc R:aefg G:hijk G:cdhi G:dejl G:fgkl
+                     2  R:abbd R:aefg G:hijk G:chil G:fgjk G:dcel
+                     4  R:abbd R:aefg G:hijk G:chil G:fgjl G:dcek
+                  -375  R:aeef R:abcd G:ghij G:cghk G:dijl G:fbkl
+                  -240  R:abbc R:efgh G:aijk G:eijl G:cdfl G:dghk
+                  76/3  R:abbc R:aefg G:hijk G:hijl G:cdek G:dfgl

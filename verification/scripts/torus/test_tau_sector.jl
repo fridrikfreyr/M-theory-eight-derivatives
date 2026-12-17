@@ -1,0 +1,25 @@
+# test_tau_sector.jl -- regression for tau_sector.jl (the matching bound of sec:W4-torus), exact mod p = 2^31 - 1.
+#   OPENBLAS_NUM_THREADS=1 JULIA_NUM_THREADS=1 nice -n 19 julia scripts/torus/test_tau_sector.jl     (about 22 min)
+# Claims: the matching bound on G^8 contact rows with internal polarizations, the Freund--Rubin proportionality of the
+# tau-sector row, and controls that must fail (a different FR content, a polarization with an external index).
+include(joinpath(@__DIR__, "tau_sector.jl"))
+res = Bool[]
+claim(name, ok) = (push!(res, ok); println(ok ? "PASS  " : "FAIL  ", name); flush(stdout))
+t0 = time()
+x = run_scenario(["same", "--points", "6", "--dk", "4", "--fr"])
+claim("tau^8 C-part (one 3-cycle), momenta in 4d: rank 1 on 6 points and on 3", x.r == 1 && x.rh == 1)
+claim("its row is proportional to the Freund--Rubin orbit sums (rank stays 1 with the FR column)", x.rf == 1)
+x = run_scenario(["same", "--points", "4", "--dk", "8"])
+claim("the same on T^3 (momenta in 8d): rank 1", x.r == 1 && x.rh == 1)
+x = run_scenario(["same", "--points", "2", "--dk", "4", "--fr", "--frcontrol"])
+claim("control: the FR column of another content is not proportional (rank 2)", x.rf == 2)
+x = run_scenario(["int:7,1", "--points", "4", "--dk", "4"])
+claim("seven legs one random internal 3-form, one leg another: rank 1 (<= 1 orbit)", x.r == 1 && x.rh == 1)
+x = run_scenario(["int:6,2", "--points", "6", "--dk", "4"])
+claim("six legs one random internal 3-form, two another: rank 2 (<= 2 orbits), saturated", x.r == 2 && x.rh == 2)
+x = run_scenario(["vec:6,2", "--points", "6", "--dk", "4"])
+claim("control: the six legs carry an external polarization index: rank > 2 (the bound needs internal polarizations)", x.r > 2)
+x = run_scenario(["pairs", "--points", "12", "--dk", "4"])
+claim("four 3-cycles, two legs each: rank 5 (<= 17 orbits), saturated", x.r == 5 && x.rh == 5)
+println("\n$(count(res))/$(length(res)) PASS  ($(round(Int, time() - t0)) s)")
+exit(all(res) ? 0 : 1)

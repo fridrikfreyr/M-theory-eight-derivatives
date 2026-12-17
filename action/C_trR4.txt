@@ -1,0 +1,7 @@
+# C_trR4.txt -- eps A tr R^4 (first monomial of the Chern-Simons term)
+# class (n_R, n_G, n_nabla) = Chern-Simons; 1 monomials; weight 4 (weights.txt); paper: appendix "The full eight-derivative action" (app:action), eq:W5-CS
+# Conventions of the paper: every monomial enters b_1 T_M2 int d^11x sqrt(-g) (...) with the weight of weights.txt;
+# R:abcd = R_abcd, G:abcd = G_abcd, D:abcde = nabla_a G_bcde, C:abc = A_abc, E:abcdefghijk = eps^{abcdefghijk}, the
+# tensor with eps_{01...10} = +sqrt(-g); each letter appears twice and is contracted with the inverse metric.
+# Coefficients p//q are exact.  tools/convention.py translates to the conventions of the derivation code.
+1              E:abcdefghijk C:abc R:delm R:fgmn R:hino R:jkol

@@ -1,0 +1,75 @@
+# g053.txt -- L_(0,5,3)
+# class (n_R, n_G, n_nabla) = (0,5,3); 69 monomials; weight 1 (weights.txt); paper: appendix "The full eight-derivative action" (app:action), eq:W5-L053
+# Conventions of the paper: every monomial enters b_1 T_M2 int d^11x sqrt(-g) (...) with the weight of weights.txt;
+# R:abcd = R_abcd, G:abcd = G_abcd, D:abcde = nabla_a G_bcde, C:abc = A_abc, E:abcdefghijk = eps^{abcdefghijk}, the
+# tensor with eps_{01...10} = +sqrt(-g); each letter appears twice and is contracted with the inverse metric.
+# Coefficients p//q are exact.  tools/convention.py translates to the conventions of the derivation code.
+5609//32       E:abcdefghijk G:fmqn G:pkha D:qpocg D:nojbl D:edmli
+3//8           E:abcdefghijk G:nmdl G:nqac D:opbgm D:iokhe D:pqlfj
+-3691//24      E:abcdefghijk G:omnk G:pgaq D:qldmj D:feblo D:pinch
+-16257//128    E:abcdefghijk G:qgma G:hnlb D:lcmfq D:nkope D:idojp
+-271//32       E:abcdefghijk G:lhao G:knbm D:idlqe D:mfgpq D:pojcn
+4887//32       E:abcdefghijk G:copa G:npqf D:gbmoh D:qmilj D:dknel
+20             E:abcdefghijk G:mjop G:lnid D:lqgfe D:nokhm D:apqcb
+-30            E:abcdefghijk G:aqoi G:gcel D:pfnoj D:nklpm D:bqmdh
+12543//32      E:abcdefghijk G:goel G:cqdj D:onmpi D:bpalk D:mfqhn
+-9217//96      E:abcdefghijk G:aocp G:qimh D:okdgn D:qlenj D:plbfm
+3241//8        E:abcdefghijk G:badp G:qfni D:neolm D:mpqhg D:jokcl
+-527//6        E:abcdefghijk G:dnop G:hlma D:pikoq D:mbgqf D:jelnc
+-13441//96     E:abcdefghijk G:qogp G:bmnh D:mildc D:aqfep D:nlokj
+425//2         E:abcdefghijk G:cmok G:qgpn D:nhdep D:jblmi D:qlafo
+-5881//32      E:abcdefghijk G:geoj G:oldm D:mnqpf D:alhkn D:cbpiq
+5627//32       E:abcdefghijk G:nlji G:mdeq D:qfpno D:mabko D:hgcpl
+575//96        E:abcdefghijk G:bjdn G:amqk D:ifglo D:mphlo D:qpecn
+-14381//48     E:abcdefghijk G:bdoj G:makl D:mfpqe D:pilon D:hqngc
+1241//6        E:abcdefghijk G:pfdj G:anlk D:qgmio D:bleoc D:mhpqn
+59//3          E:abcdefghijk G:ldjn G:pcfo D:lgeim D:baqmo D:npqhk
+1//6           E:abcdefghijk G:domj G:liqn D:mpneh D:fbkoa D:lcqgp
+14635//96      E:abcdefghijk G:dnlm G:hoil D:mfqkc D:oapeq D:gjbnp
+1253//6        E:abcdefghijk G:clmp G:glfi D:qhjom D:daonb D:pkenq
+1              E:abcdefghijk G:mcil G:qgdk D:nloma D:opqfn D:hpbej
+-217//36       E:abcdefghijk G:dblj G:ngpq D:fpoim D:nkalh D:omcqe
+1439//12       E:abcdefghijk G:mnal G:poqc D:joepf D:qkdhm D:nligb
+9371//144      E:abcdefghijk G:kcfn G:mgqh D:oipbe D:malon D:qdjpl
+277//8         E:abcdefghijk G:mlnd G:jghl D:pkoqc D:omibp D:qfnae
+1//6           E:abcdefghijk G:eqmg G:ponf D:oajbl D:ikcqh D:ndlmp
+-757//12       E:abcdefghijk G:gopl G:lhnm D:iodfp D:bjeqa D:mqcnk
+-311//12       E:abcdefghijk G:olqc G:jqoh D:imgfp D:kbnmp D:ndale
+331//4         E:abcdefghijk G:ipnq G:oame D:knjlh D:mldfq D:cbpog
+-179//6        E:abcdefghijk G:onkp G:qemo D:fblda D:mnjil D:cpgqh
+44//3          E:abcdefghijk G:pbdo G:jimn D:ogqcl D:kfaqe D:mlnph
+7//6           E:abcdefghijk G:ojlm G:paoc D:nblep D:dqnih D:qgkfm
+3//4           E:abcdefghijk G:jlop G:bcan D:ogiqf D:pmhld D:neqmk
+-20//3         E:abcdefghijk G:fgcl G:ejao D:pqkbn D:dmiol D:npqhm
+-257//24       E:abcdefghijk G:pfml G:ojpk D:cbinq D:lqonh D:gmaed
+-7//18         E:abcdefghijk G:hbfm G:ailj D:mokdq D:peogn D:lcpqn
+-110//9        E:abcdefghijk G:fpqo G:mdnl D:eholm D:kaqgb D:njcip
+95//48         E:abcdefghijk G:jqim G:onlp D:pqbal D:hcdmf D:knego
+1//8           E:abcdefghijk G:khcg G:jmoq D:pnbli D:naeoq D:lpfdm
+-19//24        E:abcdefghijk G:alco G:ipgb D:qneph D:mkonf D:dlqjm
+-200//9        E:abcdefghijk G:mnlp G:demg D:aophq D:oqlci D:fkjnb
+8//3           E:abcdefghijk G:qnkj G:onpq D:fmico D:dlaeb D:pgmlh
+863//24        E:abcdefghijk G:onpl G:kdom D:cmafl D:nepqh D:bqjig
+239//24        E:abcdefghijk G:dopk G:gnmo D:pbhqn D:mlefi D:jclaq
+-11//36        E:abcdefghijk G:paom G:omlq D:nkchb D:nigpj D:efqdl
+-33//4         E:abcdefghijk G:qgpo G:hpok D:niclm D:qemjd D:lbnfa
+-2//3          E:abcdefghijk G:jmiq G:npod D:heakm D:cflgq D:nolpb
+-4             E:abcdefghijk G:ebnj G:okiq D:alcdo D:hmfpl D:pqmng
+-44//9         E:abcdefghijk G:oelq G:aqnm D:iljgd D:hbfcp D:mopnk
+-19//24        E:abcdefghijk G:bmln G:gfdh D:jmckq D:noapq D:ieolp
+40//3          E:abcdefghijk G:pqmg G:heoj D:lincd D:bokfn D:pmqla
+293//18        E:abcdefghijk G:jdhm G:pcqo D:anebk D:ioqnl D:lmpgf
+-45//2         E:abcdefghijk G:pomc G:qdlb D:lqnfi D:oaphm D:jkegn
+-7//6          E:abcdefghijk G:nlho G:podq D:bmleq D:ckjin D:agmpf
+-1//2          E:abcdefghijk G:ojgp G:acfn D:ekmbq D:olmnp D:hqdil
+35//18         E:abcdefghijk G:obng G:ehfl D:lmqpn D:qkpod D:jiamc
+-5//2          E:abcdefghijk G:fmpe G:nopq D:cghiq D:mlban D:jlodk
+-7             E:abcdefghijk G:genq G:ohpm D:fiblc D:odnkm D:jalpq
+2              E:abcdefghijk G:admb G:lnjm D:lpcoe D:ipfqh D:gqkno
+-47//6         E:abcdefghijk G:bmdl G:pcqo D:kejon D:pmgah D:iflnq
+9//2           E:abcdefghijk G:qmlh G:mfqi D:pcgoa D:jknpe D:dbonl
+-21//4         E:abcdefghijk G:oelf G:qljn D:dhkbm D:angpi D:mcoqp
+10//3          E:abcdefghijk G:ipol G:moqj D:elqdp D:hanbc D:fkmgn
+3              E:abcdefghijk G:fkne G:ipbm D:ghnmo D:oqdlc D:alqjp
+19             E:abcdefghijk G:laep G:pqio D:bqmdn D:jmofg D:chkln
+1//4           E:abcdefghijk G:khag G:jnli D:bcmqo D:epmdf D:qplon

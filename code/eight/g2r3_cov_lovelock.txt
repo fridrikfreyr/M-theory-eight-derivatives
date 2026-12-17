@@ -1,0 +1,32 @@
+# G^2 R^3 (Lovelock scheme: with t8t8R^4 + E/4 + 16 B_(3.2), E with its Ricci terms) in the 30 covariant monomials of
+# g2r3_basis.txt: coefficient, monomial (covariant.jl with SOL_G2R3_L, 34 points of seed 77; test_eight.jl E17)
+0//1 R:bacd R:afeg R:febc G:jhgi G:djih
+96//1 R:cdab R:faeb R:dhcg G:ifej G:gjih
+-384//1 R:cbda R:efag R:hieb G:cfdj G:ghij
+-48//1 R:bacd R:efab R:jhig G:fegh G:idjc
+-384//1 R:bcad R:fegh R:fige G:hbja G:dcji
+768//1 R:dabc R:afeg R:bdch G:jife G:jhig
+-768//1 R:cdab R:agfe R:hbei G:ijch G:jgfd
+-384//1 R:bdca R:geaf R:ehbc G:fjhi G:idgj
+-192//1 R:dbac R:gfea R:echb G:fjig G:jdih
+-768//1 R:bcda R:bafe R:hgei G:hgcj G:jfdi
+0//1 R:bdac R:afeb R:ecgf G:hdji G:ighj
+-384//1 R:cdba R:egfa R:jibh G:ehcf G:gdij
+1536//1 R:cabd R:fehg R:jaie G:igbf G:dhjc
+0//1 R:abdc R:afeg R:hebf G:icjh G:igjd
+-1536//1 R:bdac R:ebfa R:ehig G:jgcf G:dhji
+384//1 R:abcd R:bfae R:cehg G:igdj G:jhfi
+768//1 R:cbad R:faeg R:ibch G:ejfd G:higj
+-384//1 R:bcda R:gaef R:hjei G:hicb G:dfjg
+0//1 R:dbac R:fega R:egbf G:chji G:ijhd
+48//1 R:dabc R:ehfg R:dbac G:feij G:hijg
+-384//1 R:cabd R:ehfg R:jaib G:cife G:djgh
+-96//1 R:adcb R:efab R:ghdc G:eigj G:jhfi
+0//1 R:dcab R:geaf R:hebi G:jhfc G:jdig
+192//1 R:dbac R:ebfa R:egfh G:gjci G:ihdj
+20//9 R:abdc R:efba R:dfce G:jhig G:gihj
+192//1 R:bdca R:aegf R:ehcb G:hjid G:fgij
+-192//1 R:abdc R:ebaf R:jghi G:cgeh G:jdif
+0//1 R:dacb R:eagf R:fheb G:igjc G:idhj
+-40//9 R:dbca R:eafb R:fced G:jgih G:jihg
+-256//1 R:cbad R:faeg R:heib G:cjhf G:igjd

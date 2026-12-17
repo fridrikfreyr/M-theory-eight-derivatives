@@ -1,0 +1,365 @@
+# join orders of packed.jl at six points (tune_pk: the 8 cheapest trees of the cost model and, with an epsilon,
+# the 8 cheapest chains from it, timed on R 1013 of (0,6,2) and of (1,5,1), point 1); tree<TAB>monomial; read by system6.jl
+# when EVAL8=packed.  A tree only orders the joins: every tree gives the same value.
+(((1, 2), 3), 4)	D:abcde D:abfgh D:cdfij D:ieghj
+(3, (1, (2, 4)))	D:abcde D:abfgh D:icdej D:fghij
+(2, ((1, 3), 4))	D:abcde D:abfgh D:icdej D:jfghi
+((1, 2), (3, 4))	D:abcde D:abfgh D:icdfj D:ieghj
+((1, 2), (3, 4))	D:abcde D:bacfg D:hdeij D:ifghj
+((1, 2), (3, 4))	D:abcde D:bacfg D:hdfij D:ieghj
+((1, 2), (3, 4))	D:abcde D:bafgh D:icdfj D:jeghi
+(2, (3, (1, 4)))	D:abcde D:bcfgh D:fdgij D:iaehj
+(3, (1, (2, 4)))	D:abcde D:bfghi D:fcdej D:jaghi
+((2, 3), (1, 4))	D:abcde D:bfghi D:fghij D:jacde
+(((((6, 1), 3), 5), 2), 4)	E:abcdefghijk G:amnb G:ljdo D:pnqfm D:okhig D:pqcle
+(5, (4, (2, (1, (3, 6)))))	E:abcdefghijk G:aohl G:kmec D:jdlfb D:mqnop D:gnqpi
+(((((6, 3), 5), 2), 1), 4)	E:abcdefghijk G:bmdl G:pcqo D:kejon D:pmgah D:iflnq
+(1, (5, (2, (4, (3, 6)))))	E:abcdefghijk G:bofp G:inel D:hdjqm D:qcknm D:galpo
+(((((6, 4), 1), 3), 5), 2)	E:abcdefghijk G:bplq G:ogmk D:dqmen D:caljf D:ohinp
+(((((6, 1), 4), 2), 3), 5)	E:abcdefghijk G:ceid G:nlhb D:mpqng D:kmljo D:qpfoa
+(((((6, 2), 1), 5), 3), 4)	E:abcdefghijk G:clmp G:glfi D:qhjom D:daonb D:pkenq
+(((((6, 4), 1), 2), 3), 5)	E:abcdefghijk G:cmni G:qehg D:qpolk D:bjaln D:odmfp
+(((((6, 4), 3), 1), 5), 2)	E:abcdefghijk G:cnqg G:bkpo D:dmihl D:fleqa D:mopjn
+(((((6, 3), 1), 2), 4), 5)	E:abcdefghijk G:copa G:npqf D:gbmoh D:qmilj D:dknel
+(((((6, 4), 3), 1), 2), 5)	E:abcdefghijk G:cqja G:lpef D:bmknd D:hmgio D:nqopl
+(((((6, 5), 3), 1), 2), 4)	E:abcdefghijk G:dcfp G:jgal D:qnemo D:lnpim D:bokqh
+(((((6, 1), 3), 4), 5), 2)	E:abcdefghijk G:dgcb G:plqh D:emfin D:jpokn D:qmloa
+(((((6, 1), 3), 2), 4), 5)	E:abcdefghijk G:dopk G:gnmo D:pbhqn D:mlefi D:jclaq
+(3, (2, (1, (5, (4, 6)))))	E:abcdefghijk G:dqlo G:mhoa D:jibmp D:lkecn D:ngfqp
+(1, (4, (2, (5, (3, 6)))))	E:abcdefghijk G:dqog G:mnhf D:bkipl D:oacqn D:lmjep
+(((((6, 1), 3), 2), 5), 4)	E:abcdefghijk G:efod G:cnmb D:onkjp D:aqilm D:pgqlh
+(((((6, 3), 4), 5), 1), 2)	E:abcdefghijk G:eqgo G:fqnd D:cnlpi D:majph D:mlbko
+(((((6, 1), 3), 5), 4), 2)	E:abcdefghijk G:fkbg G:nmql D:pcjdh D:polqm D:eanio
+(2, (3, (5, (1, (4, 6)))))	E:abcdefghijk G:fpqo G:mdnl D:eholm D:kaqgb D:njcip
+(((((6, 1), 5), 3), 2), 4)	E:abcdefghijk G:gaop G:mndi D:plcqn D:kblme D:qhojf
+(((((6, 3), 2), 4), 1), 5)	E:abcdefghijk G:gnpf G:mloi D:hoamd D:qlkbn D:qpejc
+((3, 5), (2, (4, (1, 6))))	E:abcdefghijk G:hiol G:egam D:qdpmn D:nbclj D:pkqfo
+(((((6, 3), 4), 1), 2), 5)	E:abcdefghijk G:hjnd G:qcbm D:lefgp D:poika D:mnolq
+(((((6, 2), 3), 4), 1), 5)	E:abcdefghijk G:ilnk G:qhae D:jmfoq D:clopd D:gbmnp
+(((((6, 3), 5), 1), 4), 2)	E:abcdefghijk G:jeml G:pqmi D:dlobg D:kfpnq D:oachn
+(((((6, 2), 5), 1), 4), 3)	E:abcdefghijk G:join G:dlkg D:cqopb D:mpeqf D:nmlha
+(4, (1, ((2, 3), (5, 6))))	E:abcdefghijk G:jqim G:onlp D:pqbal D:hcdmf D:knego
+(((((6, 1), 4), 3), 2), 5)	E:abcdefghijk G:khag G:jnli D:bcmqo D:epmdf D:qplon
+(((((6, 4), 2), 1), 3), 5)	E:abcdefghijk G:khpo G:gqpm D:ocanl D:jeifq D:bmnld
+(((((6, 4), 1), 5), 3), 2)	E:abcdefghijk G:knpm G:falo D:qeojc D:mhibd D:glqpn
+(((((6, 5), 4), 2), 3), 1)	E:abcdefghijk G:kqjl G:gnfp D:pqeob D:dnlmi D:haomc
+(((((6, 5), 3), 1), 2), 4)	E:abcdefghijk G:lcno G:aeoq D:dphgm D:npfiq D:jkmlb
+(((((6, 2), 1), 3), 5), 4)	E:abcdefghijk G:lfhq G:klqp D:pncjm D:beong D:moida
+(4, (2, (1, (5, (3, 6)))))	E:abcdefghijk G:lgmn G:ijqm D:bpfdl D:oahkq D:pcoen
+(((((6, 5), 3), 1), 2), 4)	E:abcdefghijk G:lgmn G:njbq D:pifol D:kcmhq D:aoepd
+(((((6, 5), 1), 2), 3), 4)	E:abcdefghijk G:lgok G:pcjq D:qnmfl D:bminh D:deaop
+(((((6, 2), 3), 1), 4), 5)	E:abcdefghijk G:ljef G:ichm D:gpkdm D:pqnoa D:nqlbo
+((2, 5), (1, (4, (3, 6))))	E:abcdefghijk G:mjfq G:nmlp D:cgdeo D:ibaoq D:hnplk
+(((((6, 5), 3), 2), 4), 1)	E:abcdefghijk G:mjop G:lnid D:lqgfe D:nokhm D:apqcb
+(((((6, 5), 3), 2), 1), 4)	E:abcdefghijk G:mlac G:ngqh D:eqpom D:iolnb D:dfkpj
+(3, (1, (2, ((4, 5), 6))))	E:abcdefghijk G:mnhl G:fqim D:ncbag D:eopqj D:okdpl
+(((((6, 5), 2), 1), 3), 4)	E:abcdefghijk G:mnlp G:demg D:aophq D:oqlci D:fkjnb
+(((((6, 3), 5), 1), 4), 2)	E:abcdefghijk G:mohk G:dnpa D:jqceg D:lbfnm D:lqpoi
+(((((6, 3), 4), 5), 2), 1)	E:abcdefghijk G:mong G:ofqn D:ibmep D:pdcal D:khjlq
+(((((6, 5), 1), 3), 4), 2)	E:abcdefghijk G:mpbh G:lqna D:mkogf D:oinlc D:epqdj
+(((((6, 3), 1), 2), 5), 4)	E:abcdefghijk G:mpfk G:jdqe D:ilgpb D:onmqh D:laonc
+(5, ((1, 4), (2, (3, 6))))	E:abcdefghijk G:nmli G:hjaf D:dceko D:nopqm D:qbglp
+(1, (2, (5, (3, (4, 6)))))	E:abcdefghijk G:nmoh G:opdm D:jlqbn D:cagiq D:efklp
+(((((6, 3), 5), 2), 4), 1)	E:abcdefghijk G:nmpg G:qoni D:eofdb D:hqlmp D:ljcak
+(((((6, 1), 2), 5), 4), 3)	E:abcdefghijk G:oamh G:fdbg D:cqnil D:mqplj D:pneok
+(((((6, 3), 4), 1), 5), 2)	E:abcdefghijk G:oelq G:aqnm D:iljgd D:hbfcp D:mopnk
+(5, (4, (1, (2, (3, 6)))))	E:abcdefghijk G:oepf G:qnho D:qaibk D:nmlcg D:dmjlp
+(((((6, 4), 2), 1), 5), 3)	E:abcdefghijk G:ognc G:nlea D:fokmp D:hjilq D:qmpbd
+(((((6, 4), 5), 3), 1), 2)	E:abcdefghijk G:ojlm G:paoc D:nblep D:dqnih D:qgkfm
+(5, (2, (1, ((3, 4), 6))))	E:abcdefghijk G:okhp G:bpma D:qnojl D:qelni D:gcdfm
+(2, (4, (3, ((1, 5), 6))))	E:abcdefghijk G:onah G:qpfi D:ljmbc D:eplqd D:nmgok
+(3, (2, ((1, 4), (5, 6))))	E:abcdefghijk G:onpl G:kdom D:cmafl D:nepqh D:bqjig
+(((((6, 5), 3), 2), 4), 1)	E:abcdefghijk G:opkm G:magn D:dbqnl D:qpiof D:lhjec
+(((((6, 4), 3), 1), 5), 2)	E:abcdefghijk G:pbdo G:jimn D:ogqcl D:kfaqe D:mlnph
+(((((6, 2), 1), 4), 3), 5)	E:abcdefghijk G:pjeo G:kqgp D:nlido D:albmq D:fhncm
+(4, (1, (3, ((2, 5), 6))))	E:abcdefghijk G:pljg G:ehqo D:idpnm D:klbmf D:qncoa
+(((((6, 4), 2), 3), 5), 1)	E:abcdefghijk G:plqn G:ikoq D:lcjma D:oefbg D:dpnhm
+(((((6, 2), 5), 4), 1), 3)	E:abcdefghijk G:pngl G:jeqh D:ifcml D:obmpn D:qoadk
+(((((6, 3), 4), 1), 2), 5)	E:abcdefghijk G:pogq G:bqlm D:koain D:mjhdn D:efpcl
+(((((6, 4), 5), 1), 2), 3)	E:abcdefghijk G:pqdo G:olbi D:ghlen D:jcnmq D:pkmaf
+(2, (1, (4, (5, (3, 6)))))	E:abcdefghijk G:qedl G:oklf D:acngm D:qhjpo D:bmnpi
+(((((6, 3), 4), 5), 1), 2)	E:abcdefghijk G:qhnb G:kdnl D:fapoc D:pmjgl D:qimeo
+(1, (2, (4, (3, (5, 6)))))	E:abcdefghijk G:qmhl G:mpbl D:noeij D:daopq D:ngfkc
+(((((6, 5), 4), 1), 2), 3)	E:abcdefghijk G:qnld G:mflo D:mcogj D:ekpnb D:iahqp
+(4, (5, (3, ((1, 2), 6))))	E:abcdefghijk G:qoap G:pbcq D:oienh D:mjkdl D:flngm
+(((((6, 5), 3), 2), 4), 1)	E:abcdefghijk R:dolb R:nplh G:pmic G:nokg D:jmfae
+(((((6, 5), 2), 1), 3), 4)	E:abcdefghijk R:dpim R:pkfn G:jlco G:olhm D:gebna
+(((((6, 4), 1), 2), 3), 5)	E:abcdefghijk R:dpjm R:mlha G:ibon G:pkec D:logfn
+(5, (1, (4, ((2, 3), 6))))	E:abcdefghijk R:fola R:mcpl G:kbem G:jpnh D:gnoid
+(((((6, 2), 1), 3), 4), 5)	E:abcdefghijk R:hjlm R:ilne G:fpmb G:coak D:pgndo
+(1, (3, (4, (2, (5, 6)))))	E:abcdefghijk R:hlme R:odnj G:mcpl G:kpgn D:fboia
+(((((6, 3), 2), 4), 1), 5)	E:abcdefghijk R:hplm R:npjo G:fceo G:badl D:ikmng
+(((((6, 4), 5), 3), 2), 1)	E:abcdefghijk R:inoh R:loep G:fcml G:jkgd D:bpamn
+(((((6, 3), 1), 5), 2), 4)	E:abcdefghijk R:joam R:bdlp G:egfm G:lpnk D:cohni
+(((((6, 4), 5), 1), 2), 3)	E:abcdefghijk R:jodm R:clnp G:ipnm G:gbfh D:loaek
+(4, (2, (5, ((1, 3), 6))))	E:abcdefghijk R:kmlo R:fanp G:meoj G:cnhi D:bdgpl
+((1, 5), (3, (2, (4, 6))))	E:abcdefghijk R:kndo R:cjpl G:heam G:ilfg D:obpnm
+(((((6, 4), 2), 5), 1), 3)	E:abcdefghijk R:lhon R:gkpm G:efln G:mibj D:ocpda
+(((((6, 2), 4), 1), 3), 5)	E:abcdefghijk R:lneo R:dmjp G:kgac G:mopl D:bfihn
+(((((6, 4), 5), 1), 2), 3)	E:abcdefghijk R:lnom R:anjp G:pdbm G:hiof D:lgcke
+(((((6, 4), 1), 3), 2), 5)	E:abcdefghijk R:loji R:mnop G:kcfm G:dhla D:gpenb
+(((((6, 2), 1), 3), 4), 5)	E:abcdefghijk R:lpni R:gnep G:kfdb G:omah D:olmjc
+(1, (2, (5, (4, (3, 6)))))	E:abcdefghijk R:lpom R:pnmh G:dafc G:kjbl D:ognie
+(((((6, 1), 4), 2), 5), 3)	E:abcdefghijk R:mblk R:aonf G:cjdp G:ghom D:lnpie
+(((((6, 3), 1), 4), 5), 2)	E:abcdefghijk R:mfla R:jnod G:igbc G:pknm D:loehp
+(5, (3, (((1, 2), 4), 6)))	E:abcdefghijk R:mjpn R:bnop G:egda G:lmoh D:cfilk
+(((((6, 5), 3), 1), 2), 4)	E:abcdefghijk R:noab R:jple G:hmpn G:ilok D:cmdgf
+(3, (4, (5, ((1, 2), 6))))	E:abcdefghijk R:nokf R:lbon G:jepd G:mpai D:mhlgc
+(1, (4, (5, (2, (3, 6)))))	E:abcdefghijk R:npjc R:lfog G:deoi G:pamb D:klhnm
+(3, ((1, 2), (4, (5, 6))))	E:abcdefghijk R:npom R:cplo G:fjli G:dngk D:amebh
+(((((6, 2), 1), 4), 3), 5)	E:abcdefghijk R:ocfl R:nbgl G:apjm G:pioe D:khndm
+(((((6, 4), 1), 3), 5), 2)	E:abcdefghijk R:ogjp R:kpml G:foen G:hdbc D:nalmi
+(((((6, 4), 2), 1), 5), 3)	E:abcdefghijk R:olhp R:dfom G:gnjp G:amkc D:neibl
+(((((6, 1), 5), 4), 3), 2)	E:abcdefghijk R:omhb R:anlc G:ldpj G:poef D:nkmig
+(((((6, 2), 5), 1), 3), 4)	E:abcdefghijk R:opfl R:bomg G:canp G:nhke D:lidjm
+(((((6, 2), 4), 3), 5), 1)	E:abcdefghijk R:ople R:mgnd G:bpmk G:ahfi D:ljnco
+(3, (4, (2, ((1, 5), 6))))	E:abcdefghijk R:pcml R:hdpo G:bnko G:jign D:melfa
+(((((6, 2), 1), 4), 3), 5)	E:abcdefghijk R:peni R:cpjo G:glnm G:kdom D:fblha
+(((((6, 2), 1), 4), 3), 5)	E:abcdefghijk R:pkog R:ablo G:hmec G:dpjn D:filnm
+(((((6, 5), 2), 4), 3), 1)	E:abcdefghijk R:plod R:bmap G:lnof G:inkh D:jecmg
+(4, (3, ((1, 2), (5, 6))))	E:abcdefghijk R:plod R:flpn G:ehmn G:mkai D:gbojc
+(((((6, 3), 5), 4), 1), 2)	E:abcdefghijk R:pmal R:cmgn G:kieh G:fbol D:jdopn
+(((((6, 2), 1), 5), 3), 4)	E:abcdefghijk R:pnka R:pnfe G:mdol G:oblj D:imgch
+(((((6, 4), 2), 1), 3), 5)	E:abcdefghijk R:pnmg R:lbmc G:kdoi G:alje D:pnfho
+(((((6, 4), 5), 1), 3), 2)	E:abcdefghijk R:pofj R:lhnk G:lonm G:ibdg D:pemac
+(4, (5, (3, (2, (1, 6)))))	E:abcdefghijk R:pojd R:kcol G:amil G:ngbf D:phenm
+(2, (3, (1, 4)))	R:abab R:cdcd R:efef R:ghgh
+(((1, 2), 3), 4)	R:abab R:cdcd R:efeg R:fhgh
+(((1, 2), 3), 4)	R:abab R:cdcd R:efgh R:efgh
+(((1, 2), 3), 4)	R:abab R:cdce R:dfeg R:fhgh
+(3, (2, (1, 4)))	R:abab R:cdce R:dffg R:ehgh
+(((1, 2), 3), 4)	R:abab R:cdce R:dfgh R:efgh
+(3, (2, (1, 4)))	R:abab R:cdef R:cdgh R:efgh
+(3, (2, (1, 4)))	R:abab R:cdef R:cgeh R:dhfg
+(2, (1, (3, 4)))	R:abac R:bdcd R:efeg R:fhgh
+(((1, 2), 3), 4)	R:abac R:bdcd R:efgh R:efgh
+(3, ((1, 2), 4))	R:abac R:bdce R:dfeg R:fhgh
+(1, (2, (3, 4)))	R:abac R:bdce R:dffg R:ehgh
+(((1, 2), 3), 4)	R:abac R:bdce R:dfgh R:efgh
+(((1, 2), 3), 4)	R:abac R:bdde R:cffg R:ehgh
+(3, ((1, 2), 4))	R:abac R:bdde R:cfgh R:efgh
+(3, (1, (2, 4)))	R:abac R:bdef R:cdeg R:fhgh
+(((1, 2), 3), 4)	R:abac R:bdef R:cdgh R:efgh
+(3, (1, (2, 4)))	R:abac R:bdef R:cgef R:dhgh
+(((1, 2), 3), 4)	R:abac R:bdef R:cgeh R:dhfg
+(4, (1, ((2, 3), 5)))	R:abcd G:ghfe G:afeg D:ckibj D:hkjdi
+(((1, 2), 3), 4)	R:abcd R:abcd D:efghi D:feghi
+(1, (2, (3, 4)))	R:abcd R:abcd R:efgh R:efgh
+(3, ((1, 2), 4))	R:abcd R:abce R:dfgh R:efgh
+(1, (2, (3, 4)))	R:abcd R:abef R:cdgh R:efgh
+(((1, 2), 3), 4)	R:abcd R:abef R:cgeh R:dhfg
+((2, (1, 3)), 4)	R:abcd R:aecf R:bgdh R:egfh
+(3, ((1, 2), 4))	R:abcd R:aecf R:bgeh R:dgfh
+(((1, 2), 3), (4, 5))	R:abcd R:bfae R:cehg G:igdj G:jhfi
+(3, ((1, 2), 4))	R:abcd R:eacd D:bfghi D:efghi
+(3, ((1, 2), 4))	R:abcd R:eacd D:ibfgh D:iefgh
+(((1, 2), 3), 4)	R:abcd R:eafc D:bdghi D:efghi
+(((1, 2), 3), 4)	R:abcd R:eafc D:ibdgh D:iefgh
+(((1, 2), 3), 4)	R:abcd R:eafc D:ibfgh D:idegh
+(((1, 2), 3), 4)	R:abcd R:efcd D:aeghi D:bfghi
+(1, (3, (2, 4)))	R:abcd R:efgd D:abchi D:efghi
+(2, ((1, 3), 4))	R:abcd R:efgd D:acehi D:bfghi
+(3, (2, (1, 4)))	R:abcd R:efgd D:cefhi D:gbahi
+(2, (1, (3, 4)))	R:abcd R:efgd D:icegh D:iabfh
+(((1, (2, 3)), 4), 5)	R:abdc R:afeg R:hebf G:icjh G:igjd
+(3, (((1, 2), 4), 5))	R:abdc R:ebaf R:jghi G:cgeh G:jdif
+((((1, 2), 3), 4), 5)	R:abdc R:efba R:dfce G:jhig G:gihj
+(1, (2, (3, 4)))	R:abef R:bafe R:cdgh R:dchg
+(3, ((1, 2), 4))	R:abef R:bafg R:cdgh R:dche
+(2, (1, (3, 4)))	R:abef R:bagh R:cdfe R:dchg
+(2, (1, (3, 4)))	R:abef R:bagh R:cdfg R:dche
+(1, (2, (3, 4)))	R:abef R:bagh R:cdhg R:dcfe
+(2, (1, (3, 4)))	R:abef R:bahe R:cdfg R:dcgh
+(2, (1, (3, 4)))	R:abef R:bcfe R:cdgh R:dahg
+(2, (3, (1, 4)))	R:abef R:bcfg R:cdgh R:dahe
+((2, (1, 3)), 4)	R:abef R:bcgh R:cdfe R:dahg
+(3, (2, (1, 4)))	R:abef R:bcgh R:cdfg R:dahe
+((1, (2, 3)), 4)	R:abef R:bcgh R:cdhg R:dafe
+(2, (1, (3, 4)))	R:abef R:bche R:cdfg R:dagh
+(1, (3, (2, 4)))	R:abef R:cdfe R:bagh R:dchg
+(1, (2, (3, 4)))	R:abef R:cdfe R:bcgh R:dahg
+(1, ((2, 3), 4))	R:abef R:cdfe R:dcgh R:bahg
+(3, (1, (2, 4)))	R:abef R:cdfg R:bagh R:dche
+(2, (3, (1, 4)))	R:abef R:cdfg R:bcgh R:dahe
+((1, (2, 3)), 4)	R:abef R:cdfg R:dcgh R:bahe
+((2, (1, 3)), 4)	R:abef R:cdgh R:bafe R:dchg
+((2, (1, 3)), 4)	R:abef R:cdgh R:bafg R:dche
+(1, ((2, 3), 4))	R:abef R:cdgh R:bahg R:dcfe
+((2, (1, 3)), 4)	R:abef R:cdgh R:bcfe R:dahg
+(3, (1, (2, 4)))	R:abef R:cdgh R:bcfg R:dahe
+(1, ((2, 3), 4))	R:abef R:cdgh R:bchg R:dafe
+(2, ((1, 3), 4))	R:abef R:cdgh R:dcfe R:bahg
+(1, ((2, 3), 4))	R:abef R:cdgh R:dcfg R:bahe
+(2, (3, (1, 4)))	R:abef R:cdgh R:dchg R:bafe
+(1, (3, (2, 4)))	R:abef R:cdhe R:bafg R:dcgh
+((2, (1, 3)), 4)	R:abef R:cdhe R:bcfg R:dagh
+(2, (3, (1, 4)))	R:abef R:cdhe R:dcfg R:bagh
+(((1, 2), 3), 4)	R:abef R:dafe R:bcgh R:cdhg
+(3, ((1, 2), 4))	R:abef R:dafg R:bcgh R:cdhe
+(2, ((1, 3), 4))	R:abef R:dagh R:bcfe R:cdhg
+(2, ((1, 3), 4))	R:abef R:dagh R:bcfg R:cdhe
+(1, ((2, 3), 4))	R:abef R:dagh R:bchg R:cdfe
+((2, (1, 3)), 4)	R:abef R:dahe R:bcfg R:cdgh
+(2, (3, ((1, 4), 5)))	R:aceg G:khfb G:bafi D:gdekj D:ijcdh
+((2, (1, 3)), (4, 5))	R:adcb R:efab R:ghdc G:eigj G:jhfi
+(4, (3, (2, (1, 5))))	R:adeb G:khig G:djfc D:ckaif D:egjhb
+((2, (3, (1, 4))), 5)	R:aebk G:kfch G:dcgj D:bgida D:fjhei
+(2, ((1, (3, 4)), 5))	R:agid G:hgkf G:bjce D:jdcei D:abkhf
+(1, ((3, 4), (2, 5)))	R:ahgj G:fagc G:iedk D:bjhke D:fidbc
+(3, ((1, (2, 4)), 5))	R:ahkd G:fiea G:gdcb D:jhgie D:fcjkb
+(3, (4, ((1, 2), 5)))	R:aidk G:idbg G:ckhf D:jbecf D:agjeh
+(4, ((2, 3), (1, 5)))	R:aifd G:gcje G:geib D:hckdj D:fbkha
+(2, ((3, (1, 4)), 5))	R:ajbk G:ekhf G:idfc D:cajig D:dbegh
+(3, ((2, (1, 4)), 5))	R:ajdh G:bfjk G:ikec D:gbiah D:gdfec
+(2, (3, (4, (1, 5))))	R:akgf G:dech G:iceb D:jakhd D:gijfb
+((1, (2, 3)), (4, 5))	R:bacd R:afeg R:febc G:jhgi G:djih
+(3, (((1, 2), 4), 5))	R:bacd R:efab R:jhig G:fegh G:idjc
+((1, (2, (3, 4))), 5)	R:bajh G:jief G:ckif D:cakdg D:ghebd
+(1, (((2, 3), 4), 5))	R:bcad R:fegh R:fige G:hbja G:dcji
+(4, (3, ((1, 2), 5)))	R:bcda R:bafe R:hgei G:hgcj G:jfdi
+(2, ((3, (1, 4)), 5))	R:bcda R:gaef R:hjei G:hicb G:dfjg
+((3, 4), ((1, 2), 5))	R:bchg G:ehba G:fkjd D:kijfc D:gaide
+(4, (((1, 2), 3), 5))	R:bdac R:afeb R:ecgf G:hdji G:ighj
+(4, ((1, 2), (3, 5)))	R:bdac R:ebfa R:ehig G:jgcf G:dhji
+((1, 3), (4, (2, 5)))	R:bdca R:aegf R:ehcb G:hjid G:fgij
+(4, ((2, (1, 3)), 5))	R:bdca R:geaf R:ehbc G:fjhi G:idgj
+((1, (3, 4)), (2, 5))	R:becg G:iakd G:kgjf D:jfehc D:baihd
+((1, 2), (3, (4, 5)))	R:begd G:aefg G:afki D:hjdcb D:chjik
+((2, 4), (3, (1, 5)))	R:begh G:dfga G:eckj D:fijac D:ibdhk
+(2, (1, (3, (4, 5))))	R:bekc G:dica G:iefg D:jdhfk D:jhgba
+((3, 4), ((1, 2), 5))	R:bgfa G:fcai G:jhkc D:bdehj D:dgkei
+((2, 4), (3, (1, 5)))	R:bgik G:fked G:acje D:afgdh D:hjcib
+((2, (3, (1, 4))), 5)	R:bhga G:fieh G:kejg D:bjcda D:kdcfi
+(2, ((1, (3, 4)), 5))	R:bhjf G:kdia G:dfgc D:cghbe D:eiajk
+((3, (1, (2, 4))), 5)	R:bhjk G:fdab G:ifke D:dcagh D:jgice
+(3, (1, (2, (4, 5))))	R:bick G:gkde G:dijf D:acjeh D:gahbf
+((((1, 2), 3), 4), 5)	R:bjhk G:fdjh G:fike D:egaic D:abcgd
+(2, (4, ((1, 3), 5)))	R:cabd R:ehfg R:jaib G:cife G:djgh
+(4, (2, (3, (1, 5))))	R:cabd R:fehg R:jaie G:igbf G:dhjc
+(((1, 3), 4), (2, 5))	R:cbad R:faeg R:heib G:cjhf G:igjd
+((2, 4), ((1, 3), 5))	R:cbad R:faeg R:ibch G:ejfd G:higj
+((2, (1, 4)), (3, 5))	R:cbda R:efag R:hieb G:cfdj G:ghij
+((2, 4), ((1, 3), 5))	R:cbfa G:idea G:ckfg D:hdijb D:hegjk
+((2, (1, (3, 4))), 5)	R:cdab R:agfe R:hbei G:ijch G:jgfd
+(3, ((1, 2), (4, 5)))	R:cdab R:faeb R:dhcg G:ifej G:gjih
+((3, (1, (2, 4))), 5)	R:cdba R:egfa R:jibh G:ehcf G:gdij
+(3, ((2, (1, 4)), 5))	R:cega G:bgfj G:dhik D:ejcbd D:fhaik
+(4, (((1, 2), 3), 5))	R:cfah G:hcik G:kgie D:ejdgb D:adfbj
+(3, ((1, (2, 4)), 5))	R:cfid G:kbig G:khej D:agdbf D:jahce
+((2, (3, (1, 4))), 5)	R:chkj G:dgkb G:ecba D:ijafh D:diegf
+(2, (3, ((1, 4), 5)))	R:cibk G:agfe G:haje D:ifdhk D:gjdbc
+(1, (2, ((3, 4), 5)))	R:cihb G:deih G:fcaj D:gkefj D:adbkg
+((1, (2, 4)), (3, 5))	R:cjde G:ghad G:bikj D:bfacg D:hifek
+(2, (1, (4, (3, 5))))	R:cjde G:hacj G:kbfi D:dgahe D:bkgfi
+(3, (1, (2, (4, 5))))	R:cjhb G:jaif G:cige D:dhkaf D:dkbeg
+((2, 3), ((1, 4), 5))	R:cjia G:gbie G:fkgb D:fcjdh D:eakdh
+(2, (4, (3, (1, 5))))	R:cjkd G:hgae G:bijf D:fheia D:kbcdg
+(2, ((1, (3, 4)), 5))	R:dabc G:hegf G:ijka D:jkbic D:hfedg
+((2, (1, 3)), (4, 5))	R:dabc R:afeg R:bdch G:jife G:jhig
+(2, (4, ((1, 3), 5)))	R:dabc R:ehfg R:dbac G:feij G:hijg
+(3, (4, (1, (2, 5))))	R:dacb G:feag G:khji D:ibkjh D:dfegc
+((1, (2, 3)), (4, 5))	R:dacb R:eagf R:fheb G:igjc G:idhj
+(1, (4, ((2, 3), 5)))	R:dahf G:jbcg G:ejbk D:egfid D:cahik
+(3, ((1, 2), (4, 5)))	R:dbac R:ebfa R:egfh G:gjci G:ihdj
+(4, ((1, (2, 3)), 5))	R:dbac R:fega R:egbf G:chji G:ijhd
+((1, 3), ((2, 4), 5))	R:dbac R:gfea R:echb G:fjig G:jdih
+((1, 3), (2, (4, 5)))	R:dbca R:eafb R:fced G:jgih G:jihg
+((1, (3, 4)), (2, 5))	R:dbgj G:ahje G:hfcg D:cdifk D:iaekb
+(4, ((1, 3), (2, 5)))	R:dbij G:cahe G:jfgi D:kgfeh D:ckdba
+(2, (3, ((1, 4), 5)))	R:dcab R:geaf R:hebi G:jhfc G:jdig
+(2, ((3, (1, 4)), 5))	R:dcge G:hibk G:hgjk D:cajdf D:fbaie
+(4, (3, ((1, 2), 5)))	R:dekb G:ikgb G:hdjc D:cafhi D:egajf
+(4, ((1, (2, 3)), 5))	R:dfgc G:abki G:abfi D:jcgeh D:djhke
+(4, (3, ((1, 2), 5)))	R:dfhk G:fcbd G:beji D:ehagj D:kcgia
+((3, (2, (1, 4))), 5)	R:dgfh G:kgea G:jedb D:chkfi D:ajbci
+((3, (1, (2, 4))), 5)	R:dgik G:ghaj G:debc D:afbkh D:ficje
+(4, (2, ((1, 3), 5)))	R:dhef G:icgk G:hbea D:agkbj D:fcidj
+((1, 3), (2, (4, 5)))	R:dhje G:acgb G:adef D:ijfkb D:kghic
+(((1, 2), 3), (4, 5))	R:dhjf G:kjfb G:edbi D:gcaik D:cegha
+(((2, (1, 3)), 4), 5)	R:djec G:cdba G:hjae D:fbikg D:figkh
+(3, ((1, (2, 4)), 5))	R:dkhe G:cjib G:idgf D:cebka D:ajhgf
+(2, (3, (4, (1, 5))))	R:ecfj G:kbih G:dhia D:egdak D:fbgjc
+(2, (4, (3, (1, 5))))	R:edcb G:icah G:jgkb D:kifha D:fgjde
+(3, (4, (2, (1, 5))))	R:egdk G:hbdf G:hija D:jaigc D:kcbfe
+(3, ((2, (1, 4)), 5))	R:egkb G:gidh G:jcfa D:ebdja D:khfic
+((2, 4), (1, (3, 5)))	R:ehai G:fcgb G:kadj D:gibcd D:kfehj
+(4, (2, ((1, 3), 5)))	R:ehbi G:ikja G:hgec D:jkdbf D:gfacd
+(3, (4, (1, (2, 5))))	R:ehga G:hjfd G:kgbc D:ikabc D:edjfi
+((1, (2, 3)), (4, 5))	R:ehkg G:dfbc G:hbcf D:iagej D:adijk
+(2, (4, (3, (1, 5))))	R:eiac G:kfbc G:dkjg D:jbhfe D:agihd
+(4, (2, ((1, 3), 5)))	R:eihf G:kjgc G:jbih D:gadbc D:eafkd
+(3, (2, ((1, 4), 5)))	R:ejak G:hbdg G:hikb D:aecjf D:icgfd
+(3, ((1, (2, 4)), 5))	R:fabg G:jfke G:bhdc D:iajkg D:iechd
+((1, (2, 3)), (4, 5))	R:fakd G:kecg G:fceh D:jgbai D:ijdhb
+((2, (1, (3, 4))), 5)	R:fbdh G:dkac G:fjeg D:gjahi D:ebkci
+((1, (2, 3)), (4, 5))	R:fcae G:bcid G:aijb D:hfgjk D:hgedk
+(4, ((1, (2, 3)), 5))	R:fche G:aijc G:jgah D:kbgdf D:edkbi
+(2, (4, ((1, 3), 5)))	R:fdcg G:iehk G:dfkj D:cbhia D:gbaej
+(4, (2, (3, (1, 5))))	R:fdec G:kdga G:jkbe D:ahigj D:cihbf
+((3, (2, (1, 4))), 5)	R:fdib G:facj G:gekh D:ihdga D:ekcjb
+((2, (1, (3, 4))), 5)	R:fdig G:dekb G:hgja D:jabic D:cekfh
+(((1, 3), 4), (2, 5))	R:feag G:cbij G:ghdf D:ahbkd D:kjiec
+((3, ((1, 2), 4)), 5)	R:fegk G:gdjk G:cabi D:chdef D:jabih
+((3, (2, (1, 4))), 5)	R:feki G:dijc G:hjgb D:acehk D:dgafb
+(2, (4, (3, (1, 5))))	R:fgad G:ihjc G:kjge D:kibhd D:caefb
+(((1, (2, 3)), 4), 5)	R:fgbi G:edkb G:idka D:gcjeh D:chafj
+((2, 3), ((1, 4), 5))	R:fgib G:cahd G:achk D:ijgek D:fbdej
+((3, 4), (2, (1, 5)))	R:fhba G:igjh G:kced D:ibdck D:ajfeg
+(4, ((2, 3), (1, 5)))	R:fhbi G:ecdk G:edca D:ijgbk D:fahgj
+(2, ((3, (1, 4)), 5))	R:fhgk G:iacj G:jdhb D:fgeba D:dikec
+((1, 2), (3, (4, 5)))	R:ficd G:bcji G:fhag D:ekghb D:ejdka
+(2, (1, ((3, 4), 5)))	R:fjad G:acdk G:begf D:cgihb D:hiejk
+(3, (4, ((1, 2), 5)))	R:fjag G:cgad G:iehk D:jdkbe D:cifhb
+(3, ((2, (1, 4)), 5))	R:fjha G:bkhi G:cekd D:agjbf D:gceid
+((1, ((2, 3), 4)), 5)	R:fjkh G:daje G:dcba D:bfgie D:ikhgc
+(3, (4, (1, (2, 5))))	R:fkai G:kbge G:chgj D:dhjai D:ecbdf
+(3, ((1, (2, 4)), 5))	R:fkce G:iegb G:ahjf D:gikbd D:cdjah
+(3, (4, ((1, 2), 5)))	R:gbhd G:idcb G:jfke D:efgja D:cakih
+((1, (2, 4)), (3, 5))	R:gcka G:bjeh G:fdgi D:hfekc D:dabij
+((3, ((1, 2), 4)), 5)	R:gdef G:jdhf G:ieck D:iajhb D:bckga
+(1, (4, ((2, 3), 5)))	R:gfdj G:biaj G:hkib D:acedg D:hcfek
+(2, ((3, (1, 4)), 5))	R:ghaj G:ckdf G:gcei D:abihj D:ebfkd
+(((1, (2, 3)), 4), 5)	R:ghca G:bihd G:kgdi D:kjefa D:jbcfe
+(2, ((1, (3, 4)), 5))	R:gjbh G:dack G:eich D:fiebj D:fkadg
+(1, (2, ((3, 4), 5)))	R:gjbi G:ekjd G:ahcf D:fdbcg D:haeik
+(3, (4, ((1, 2), 5)))	R:gjef G:cgfi G:khab D:bhjdi D:eakdc
+((2, (3, (1, 4))), 5)	R:gkch G:gdbe G:afej D:cfhai D:dibkj
+(4, ((2, (1, 3)), 5))	R:gkij G:fkdh G:fgci D:ceabd D:jbahe
+(3, (2, (4, (1, 5))))	R:gkjd G:bfhc G:fjhe D:kieba D:ciagd
+((3, (2, (1, 4))), 5)	R:hage G:ibde G:gcif D:akbjh D:fkdcj
+(2, (4, (3, (1, 5))))	R:hcef G:ibdj G:hgka D:cabjd D:ekgif
+((1, (2, 3)), (4, 5))	R:hdib G:egkf G:egfb D:aijch D:adjck
+(3, (4, (1, (2, 5))))	R:hgda G:akeb G:ijcf D:ejhic D:bkgfd
+(3, ((2, (1, 4)), 5))	R:hgik G:kabe G:ajfd D:efhci D:cjdgb
+(2, (1, (3, (4, 5))))	R:ibhd G:hcej G:fdek D:kbajg D:aifcg
+(((1, (2, 3)), 4), 5)	R:idcf G:kicj G:kjae D:afgbh D:egbhd
+(2, (4, (3, (1, 5))))	R:idha G:gfej G:cbkd D:gcfej D:hbaik
+((2, (1, 4)), (3, 5))	R:iedg G:cefb G:kbah D:jicdh D:kfgja
+(3, (2, ((1, 4), 5)))	R:ihkb G:egjd G:efdc D:ifakg D:hcbaj
+(3, (1, (2, (4, 5))))	R:ijed G:cdbf G:gfij D:gekah D:abkhc
+((3, ((1, 2), 4)), 5)	R:ikhg G:jcki G:fdja D:febhc D:gdeab
+(3, (2, ((1, 4), 5)))	R:jakd G:hkcf G:cefg D:jaeib D:ibghd
+(4, (3, ((1, 2), 5)))	R:jbig G:eiaj G:gfhc D:dkbch D:edfak
+((2, (3, (1, 4))), 5)	R:jdba G:echf G:hkgb D:fgdai D:ekjci
+(((1, 2), 3), (4, 5))	R:jdgc G:ikjf G:abck D:dfhbe D:iegah
+(3, (4, (2, (1, 5))))	R:jeaf G:hdbk G:digf D:cigjb D:ckhea
+((2, 3), (4, (1, 5)))	R:jeca G:kgjd G:hkdf D:fgbie D:acibh
+(3, ((1, (2, 4)), 5))	R:jfah G:cadi G:bgje D:dcifk D:bkegh
+(3, ((1, (2, 4)), 5))	R:jfdg G:aehj G:iecf D:ghbka D:bcdki
+(3, (4, (1, (2, 5))))	R:jgcb G:edch G:ikfa D:bikjf D:ahdeg
+(3, (4, ((1, 2), 5)))	R:jhfc G:hgjk G:deab D:idbfe D:gkica
+(3, (((1, 2), 4), 5))	R:jhkf G:kfcg G:bcde D:aghij D:ediab
+(2, ((1, (3, 4)), 5))	R:jief G:hikd G:ajcb D:aefgc D:dhgkb
+(2, ((3, (1, 4)), 5))	R:jikb G:aefh G:cakd D:djfig D:ceghb
+(4, (((1, 2), 3), 5))	R:kaei G:khge G:bhgj D:adfbc D:jifdc
+(3, (2, ((1, 4), 5)))	R:kafi G:gjac G:djgb D:idkhe D:fechb
+((1, (3, 4)), (2, 5))	R:kbij G:begf G:dcak D:eicdh D:ahjgf
+(4, ((1, (2, 3)), 5))	R:keda G:fcga G:fech D:hbidj D:kbijg
+(3, (2, (1, (4, 5))))	R:kfhe G:kjbc G:hbgj D:iagcd D:feaid
+(3, ((2, (1, 4)), 5))	R:kfhi G:deah G:ajbg D:kdgci D:jcfbe
+((1, 2), (3, (4, 5)))	R:kfic G:gief G:ajbg D:djchb D:dkeha
+(4, (2, (1, (3, 5))))	R:kgbi G:fdjk G:cbjh D:egafd D:iaceh
+(4, (3, (2, (1, 5))))	R:kgch G:hbij G:afje D:baied D:gkdcf
+(((2, (1, 3)), 4), 5)	R:kgji G:kiab G:gjeh D:ebdcf D:fcdah
+(2, (4, (3, (1, 5))))	R:khcf G:baei G:cdij D:gabfj D:edkhg
+(4, ((2, (1, 3)), 5))	R:kidb G:dhef G:kgbf D:jheac D:caigj

@@ -1,0 +1,17 @@
+# B32.txt -- L_(2,2,2)
+# class (n_R, n_G, n_nabla) = (2,2,2); 11 monomials; weight 1 (weights.txt); paper: appendix "The full eight-derivative action" (app:action), eq:W5-L222
+# Conventions of the paper: every monomial enters b_1 T_M2 int d^11x sqrt(-g) (...) with the weight of weights.txt;
+# R:abcd = R_abcd, G:abcd = G_abcd, D:abcde = nabla_a G_bcde, C:abc = A_abc, E:abcdefghijk = eps^{abcdefghijk}, the
+# tensor with eps_{01...10} = +sqrt(-g); each letter appears twice and is contracted with the inverse metric.
+# Coefficients p//q are exact.  tools/convention.py translates to the conventions of the derivation code.
+-384           R:abcd R:efgd D:abchi D:efghi
+128            R:abcd R:eafc D:bdghi D:efghi
+-64            R:abcd R:efcd D:aeghi D:bfghi
+-96            R:abcd R:efgd D:cefhi D:gbahi
+16             R:abcd R:abcd D:efghi D:feghi
+-768           R:abcd R:efgd D:acehi D:bfghi
+64             R:abcd R:eacd D:ibfgh D:iefgh
+16             R:abcd R:eacd D:bfghi D:efghi
+-192           R:abcd R:eafc D:ibfgh D:idegh
+-384           R:abcd R:efgd D:icegh D:iabfh
+192            R:abcd R:eafc D:ibdgh D:iefgh

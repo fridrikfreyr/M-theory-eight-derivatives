@@ -1,0 +1,107 @@
+# shifted_bilinears.txt -- Q(R~) and L~_(0,8,0): the action on backgrounds with parallel four-form, in the shifted
+# curvature (paper: appendix "Rewriting the action in a shifted curvature" (app:shifted)); 74 contractions, each with weight one.
+# Factors: X:abcd = shifted curvature R~_abcd, H:abcd = H_ab,cd = G_abij G_cdij, M:ab = M_ab = G_aijk G_bijk,
+# N:abcdef = N_abc,def = G_abci G_defi, S = G_abcd G_abcd (a factor without indices).  Same line format and contraction
+# rule as the operator files; no epsilon, so the file is the same in the conventions of the paper and of the derivation.
+# The comment lines group the contractions by their factors.
+# HHHH (16)
+6679//6048     H:abgh H:abij H:gkhp H:ijkp
+-1//756        H:abgp H:agbp H:hino H:hnio
+-481//6048     H:adhi H:aedo H:hjip H:eojp
+-4427//6048    H:cdef H:cdil H:eimn H:fmln
+19919//30240   H:cdef H:cdlm H:ekln H:fkmn
+-169//2160     H:cdef H:cdmn H:ekfl H:kmln
+-937//15120    H:cdef H:cefl H:dkmn H:kmln
+-1133//2160    H:cdef H:ceil H:dimn H:fmln
+5029//15120    H:cdef H:celm H:dkln H:fkmn
+2945//3024     H:cdef H:cemn H:dkfl H:kmln
+-1237//15120   H:cdef H:cgem H:glfn H:dlmn
+-545//504      H:cdef H:cgfn H:dlmn H:eglm
+17489//15120   H:cdef H:ciem H:dlin H:flmn
+29879//60480   H:cdef H:efmn H:ijcd H:ijmn
+27103//15120   H:cdef H:eidm H:clin H:flmn
+3103//6720     H:cdef H:ghcd H:egop H:fhop
+# HHHM (5)
+-6145//3024    M:de H:dfkl H:efmn H:klmn
+-3631//630     M:de H:dfmn H:ekfl H:kmln
+5281//5670     M:de H:dhei H:hlmn H:imln
+5533//30240    M:de H:dhij H:eiop H:hjop
+-2761//12960   M:de H:dhij H:ikjp H:ehkp
+# HHHN (9)
+-81//280       H:cdef H:cdkl N:efjkmn H:jmln
+2857//2520     H:cdef H:cedi N:fjlimp H:jmlp
+-111//280      H:cdef H:cijl N:dejlop H:foip
+3907//10080    H:cdef N:cdehkl H:fhmn H:kmln
+5381//10080    H:cdef N:cdejmn H:fjkl H:klmn
+369//560       H:cdef N:cdhkmn H:ekfl H:hmln
+153//560       H:cdef N:cegfkl H:dgmn H:kmln
+-15//14        H:cdef N:cehflm H:dkln H:hkmn
+-213//1120     N:abcgjk H:ablm H:cgln H:jkmn
+# HHHS (4)
+60917//77760   H:abij H:agbh H:gihj S
+-112087//544320 H:cdef H:cgdp H:efgp S
+33653//241920  H:cdef H:efij H:ijcd S
+32971//108864  H:cdef H:egdl H:clfg S
+# HHHX (1)
+-464//45       X:elgm H:cdef H:cgfn H:dlmn
+# HHMM (5)
+82211//68040   M:de H:dfkl H:efkm M:lm
+-35129//27216  M:de H:dhei H:hlim M:lm
+-1961//45360   M:de M:de H:ijop H:iojp
+-10369//136080 M:de M:dl H:ekmn H:kmln
+24509//34020   M:de M:fl H:dlop H:efop
+# HHMN (2)
+-1333//1260    M:de H:dfik N:efilmn H:klmn
+-1033//3780    M:de N:dfglmn H:fgek H:lmkn
+# HHMS (1)
+106979//816480 M:de H:dhij H:eihj S
+# HHNN (5)
+3//28          H:cdef H:cglm N:dgkeno N:flnkmo
+-3//28         H:cdef H:gjcd N:eglmno N:lmnfjo
+3//28          H:cdef N:cdemop H:fjkl N:jkmlop
+-3//10         H:cdef N:cehdij N:fhlimn H:jmln
+33//280        H:cdef N:eghjlp N:ghjcdm H:lmfp
+# HHNS (1)
+11063//120960  H:cdef N:cdejkl H:fjkl S
+# HHSS (1)
+-108061//3265920 H:abgp H:agbp S S
+# HHXX (5)
+-48            X:djek X:gjkl H:cdef H:cgfl
+38//3          X:egkl X:fkhl H:cdef H:ghcd
+74//3          X:ejkl X:gjkl H:cdef H:cgdf
+-215//3        X:ghkl X:ikjl H:abgh H:abij
+-2//3          X:hijk X:hijk H:abgl H:agbl
+# HMMM (1)
+-9481//17010   M:de H:dhei M:hm M:im
+# HMMN (1)
+1397//1134     M:de M:di N:ejlimp H:jmlp
+# HMMS (1)
+328519//1224720 M:de H:dhei M:hi S
+# HMXX (2)
+16//9          X:ehkl X:ijkl M:de H:dhij
+-146//9        X:gjkl X:hjkl M:ai H:aghi
+# HNNS (1)
+-1//240        N:bcdefg H:bhco S N:ehodfg
+# HNXX (2)
+56             X:ehik X:ijhk H:adfl N:aefdjl
+-20            X:ghkl X:ijkl H:abeg N:abehij
+# HSXX (1)
+5//6           X:ghkl X:ikjl S H:ghij
+# MMMM (2)
+3101//17496    M:de M:de M:lm M:lm
+213361//408240 M:de M:di M:em M:im
+# MMMS (1)
+-30167//90720  M:de M:di M:ei S
+# MMSS (1)
+48971//1306368 M:de M:de S S
+# MMXX (2)
+-152//27       X:ejkl X:fjkl M:de M:fd
+-2//3          X:ijkl X:ijkl M:de M:de
+# MSXX (1)
+-133//27       X:eijl X:jkil S M:ek
+# NNNN (1)
+-33//70        N:bcdefg N:beifmn N:cjlino N:jmodgl
+# SSSS (1)
+-153367//39191040 S S S S
+# SSXX (1)
+-17//54        X:ijkl X:ijkl S S
