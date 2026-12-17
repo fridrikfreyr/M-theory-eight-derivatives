@@ -27,7 +27,7 @@ The times and peak memory quoted here and in the guides were measured on one cor
 
 ## Setup: the action in the conventions of the derivation
 
-The programs evaluate the action in the conventions in which it was derived. These differ from those of `../action/` in the sign of every monomial with $\epsilon$ and in the normalization of two four-field terms (see `../README.md`, section *The conventions of the derivation and the translator*). The setup writes these files once:
+The programs evaluate the action in the conventions in which it was derived. These differ from those of `../action/` in the sign of every monomial with $`\epsilon`$ and in the normalization of two four-field terms (see `../README.md`, section *The conventions of the derivation and the translator*). The setup writes these files once:
 
 ```sh
 python3 setup_action.py
@@ -50,7 +50,7 @@ The weights identify the conventions. In `../action/` the weights of `B32`, `B33
 
 On one core the setup takes 0.17 s with a peak of 21 MB, and the self-test 0.18 s with 21 MB.
 
-Every program checks `input/action/` in the same way before it reads the first coefficient, and stops with a message if the directory is missing or has changed. The programs never read `../action/` directly, apart from the table of the shifted-curvature form, `../action/shifted_bilinears.txt`. That table contains no $\epsilon$ and no weights, so it is the same in both conventions and is read as published.
+Every program checks `input/action/` in the same way before it reads the first coefficient, and stops with a message if the directory is missing or has changed. The programs never read `../action/` directly, apart from the table of the shifted-curvature form, `../action/shifted_bilinears.txt`. That table contains no $`\epsilon`$ and no weights, so it is the same in both conventions and is read as published.
 
 The checks of the setup concern conventions: which convention a set of files is in, and that a translation and its inverse return the published files. They do not compare the coefficients with the paper.
 
@@ -72,7 +72,7 @@ After the setup, one program gives a first result in under 20 seconds:
 OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/flux/fr_split.py       # 18 checks, 17 s, 35 MB
 ```
 
-It evaluates every class of the action on products of Einstein spaces with Freund–Rubin flux, by two independent methods, and ends with the line `total 31104 3456 -864`: the constant $a_0$ and the Weyl-squared coefficients $a_2$ of `eq:FRvalues`, whose split by class is `tab:W2-FR` (Section 4.1; [guide](04-holography/4.1-freund-rubin/README.md)).
+It evaluates every class of the action on products of Einstein spaces with Freund–Rubin flux, by two independent methods, and ends with the line `total 31104 3456 -864`: the constant $`a_0`$ and the Weyl-squared coefficients $`a_2`$ of `eq:FRvalues`, whose split by class is `tab:W2-FR` (Section 4.1; [guide](04-holography/4.1-freund-rubin/README.md)).
 
 One calculation leads from the action to a printed number of the paper in about 100 seconds:
 
@@ -80,7 +80,7 @@ One calculation leads from the action to a printed number of the paper in about 
 OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/bmn/check_bmn.py       # 16 checks, 98 s, 83 MB
 ```
 
-It solves the radial equations of the thermal BMN background at 40 digits, evaluates the terms of the action that contribute at order $\mu^2$ on its eleven-dimensional uplift, and integrates. It finds $f_2=0.2098909598426055\ldots$, which agrees with the stored reference value within the tolerance $10^{-15}$ (printed as $0.209891$ in `eq:W3-bmn`), and $b_2=\tfrac{13}5f_2$ (Section 5.5; [guide](05-black-holes/5.5-bmn/README.md)).
+It solves the radial equations of the thermal BMN background at 40 digits, evaluates the terms of the action that contribute at order $`\mu^2`$ on its eleven-dimensional uplift, and integrates. It finds $`f_2=0.2098909598426055\ldots`$, which agrees with the stored reference value within the tolerance $`10^{-15}`$ (printed as $`0.209891`$ in `eq:W3-bmn`), and $`b_2=\tfrac{13}5f_2`$ (Section 5.5; [guide](05-black-holes/5.5-bmn/README.md)).
 
 The table of the shifted-curvature form, `../action/shifted_bilinears.txt`, follows from the action in about 90 seconds and 0.35 GB. The three programs run in this order, and the last one compares the regenerated table with the published one, row by row:
 
@@ -113,7 +113,7 @@ The commands below run in a few minutes or less. Longer commands follow in the n
 | §5.1, F.1 | [5.1](05-black-holes/5.1-method/README.md) | `thermo/check_phases.py` (2 s, 80 MB) | formula | fully tested |
 | §5.2, F.2, F.4 | [5.2](05-black-holes/5.2-ads4/README.md) | `thermo/check_phases.py`; `thermo/universal_twist.py` (46 s, 0.12 GB); `thermo/twist_action_point.py` (29 s, 1.7 GB) | formula, action | fully tested |
 | §5.2 and E.6, unequal fluxes | [5.2, unequal fluxes](05-black-holes/5.2-unequal-flux/README.md) | `thermo/stu_compare.py` (1.5 s); `thermo/stu_parts.py F` (4 s), `A,E` (18 s), `B` (46 s); `thermo/stu_node.py` (65 s, 1.2 GB) | replay, comparison, action | fully tested |
-| §5.3, F.5 | [5.3](05-black-holes/5.3-ads57/README.md) | `thermo/check_phases.py` | formula | fully tested (Schwarzschild–AdS$_7$ only) |
+| §5.3, F.5 | [5.3](05-black-holes/5.3-ads57/README.md) | `thermo/check_phases.py` | formula | fully tested (Schwarzschild–$`\mathrm{AdS}_7`$ only) |
 | §5.4, F.3 | [5.4](05-black-holes/5.4-extremality/README.md) | `thermo/check_phases.py`; `thermo/fixed_charge_entropy.py` (88 s, 0.12 GB) | formula | fully tested |
 | | | `thermo/extremal_rn.py --configs E1` (26 s, 0.13 GB) | formula | partially tested (one of five near horizons) |
 | §5.5, F.6 | [5.5](05-black-holes/5.5-bmn/README.md) | `bmn/check_inputs.py` (6 s); `bmn/check_bmn.py` (98 s, 83 MB) | action | fully tested |
@@ -161,7 +161,7 @@ A program exits with status 0 when every check it ran passed, and with status 1 
 
 Three commands are expected to end with a nonzero status:
 
-- `masses/cc0/compare_c00.py --control` multiplies the prediction by $1.0005$ and must report tension at all three orders, with exit status 1.
+- `masses/cc0/compare_c00.py --control` multiplies the prediction by $`1.0005`$ and must report tension at all three orders, with exit status 1.
 - `masses/cc0/check_record.py` replays the integral over the one-scalar uplift from its quadrature nodes. These are not distributed, so it stops with status 2 before computing anything.
 - `fourd/check_fourd.py --fit` and `--closure` replay stored evaluations of the action. These are not distributed, so both stop with status 1 before any check.
 
@@ -173,7 +173,7 @@ The guides list, under *Limits* or *Not covered*, the statements of their sectio
 - the transgression terms of Appendix E.5;
 - the fits of Section 4.2 and Appendices E.2–E.4, which need stored evaluations of the action at many points;
 - the integral over the uplift with two equal masses in Section 4.4;
-- the thermal free energies of Kerr–AdS$_4$ and Kerr–Newman–AdS$_4$, AdS$_5$, Kerr–AdS$_7$ and the other branes of Appendix F.6;
+- the thermal free energies of Kerr–$`\mathrm{AdS}_4`$ and Kerr–Newman–$`\mathrm{AdS}_4`$, $`\mathrm{AdS}_5`$, Kerr–$`\mathrm{AdS}_7`$ and the other branes of Appendix F.6;
 - the exterior integral behind `eq:W3-GqRN`;
 - Appendices D.1–D.4 and D.7.
 
@@ -191,7 +191,7 @@ The guides list, under *Limits* or *Not covered*, the statements of their sectio
 
 Programs read `input/action/`, `../action/shifted_bilinears.txt` and files under `data/`, and write only under `runs/`. Nothing in `scripts/`, `data/`, `input/` or `../action/` is written by a check.
 
-Modules shared by several groups of programs are `scripts/fourd/evaluate.py` (every operator of the action at a point, exactly modulo a prime), `geometry.py` (exact curvature and four-form of the eleven-dimensional uplift), `cs.py` (the Chern–Simons term on the uplift), `points.py`, `fit.py` and `fourd.py` (configurations, modular arithmetic and the four-derivative basis in four dimensions), and `scripts/flux/weyl96.py` ($t_8t_8W^4$ for four-dimensional Weyl tensors, from the action file and from the trace formula).
+Modules shared by several groups of programs are `scripts/fourd/evaluate.py` (every operator of the action at a point, exactly modulo a prime), `geometry.py` (exact curvature and four-form of the eleven-dimensional uplift), `cs.py` (the Chern–Simons term on the uplift), `points.py`, `fit.py` and `fourd.py` (configurations, modular arithmetic and the four-derivative basis in four dimensions), and `scripts/flux/weyl96.py` ($`t_8t_8W^4`$ for four-dimensional Weyl tensors, from the action file and from the trace formula).
 
 ## Reading inputs and writing output
 
