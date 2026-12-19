@@ -97,17 +97,17 @@ Three inputs are named by programs but not distributed. Without them the program
 | file | role | named in |
 |---|---|---|
 | `certificate.py` | regenerates the certificates of data/R1/ from the action; writes runs/R1/flux/ | [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md) |
-| `check_flux.py` | exact parallel-flux identities: eq:W2-FRdensity on products, eq:W2-three, G^8 on simple flux, the certificates of data/R1/ | [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md) |
+| `check_flux.py` | exact parallel-flux identities: eq:W2-FRdensity on products, eq:W2-three, G^8 on simple flux, the certificates of data/R1/ | [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [4.2-minimal](04-holography/4.2-minimal/README.md) |
 | `commute.py` | the curvature dependence from commuting two derivatives on G |  |
 | `fr_shifted.py` | Freund-Rubin constant and Weyl-squared coefficients split by the pieces of the shifted form | [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [H](appendices/H/README.md) |
-| `fr_split.py` | the Freund-Rubin constant and Weyl-squared coefficients of the action, class by class (tab:W2-FR) | index; [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [D.5-torus](appendices/D/D.5-torus/README.md), [G](appendices/G/README.md) |
+| `fr_split.py` | the Freund-Rubin constant and Weyl-squared coefficients of the action, class by class (tab:W2-FR) | index; [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [4.2-minimal](04-holography/4.2-minimal/README.md), [D.5-torus](appendices/D/D.5-torus/README.md), [G](appendices/G/README.md) |
 | `jet.py` | first jets of a varying simple flux satisfying the form equations |  |
 | `product_curvature.py` | diagonal curvature operators on each factor; exact coefficient extraction |  |
 | `reduce_flux.py` | contraction of a simple G by the determinant identity |  |
 | `shifted_table.py` | Reader of the table of the shifted-curvature form, ../action/shifted_bilinears.txt (paper, app:shifted) | [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [H](appendices/H/README.md), [I](appendices/I/README.md) |
 | `surfaces.py` | three Einstein surfaces and a five-dimensional Einstein factor |  |
 | `verify.py` | comparison of the certificates of data/R1/ with the action, by polarization of R |  |
-| `weyl96.py` | t8t8 W^4 = 96 W_+^2 W_-^2 for four-dimensional Weyl tensors, exactly | index; [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [5.1-method](05-black-holes/5.1-method/README.md) |
+| `weyl96.py` | t8t8 W^4 = 96 W_+^2 W_-^2 for four-dimensional Weyl tensors, exactly | index; [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [4.2-minimal](04-holography/4.2-minimal/README.md), [5.1-method](05-black-holes/5.1-method/README.md) |
 | `x8_sign.py` | Sign of X_8 against the Pontryagin forms, in exact rational arithmetic | [4.1-freund-rubin](04-holography/4.1-freund-rubin/README.md), [G](appendices/G/README.md) |
 
 ### `scripts/fourd/`
@@ -128,7 +128,7 @@ Three inputs are named by programs but not distributed. Without them the program
 | `n010_torsion.py` | the torsion class of the AdS4 x N^{0,1,0} duals of T(k,r1,r2)_{N1,N2} (app:W2-SE of the paper) | [4.3-ensembles](04-holography/4.3-ensembles/README.md) |
 | `points.py` | evaluate the action (every class, unit weights) on uplifted 4d configurations |  |
 | `saddles.wls` | Mathematica: the integral of the D-term on the supersymmetric Euclidean saddles (optional) | index; [4.3-ensembles](04-holography/4.3-ensembles/README.md) |
-| `se7.py` | the Bochner invariants, a_0 and the local Airy constant of regular Sasaki-Einstein X7, exactly | [4.2-minimal](04-holography/4.2-minimal/README.md) |
+| `se7.py` | the Bochner invariants, a_0, a_2 and the local Airy constant of regular Sasaki-Einstein X7, exactly | [4.2-minimal](04-holography/4.2-minimal/README.md) |
 
 ### `scripts/fourd/mixed/`
 

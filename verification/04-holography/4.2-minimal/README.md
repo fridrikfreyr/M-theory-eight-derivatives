@@ -1,17 +1,60 @@
-# 4.2 Four-dimensional minimal gauged supergravity: parity and direct checks
+# 4.2 Four-dimensional minimal gauged supergravity: the action from $`F=0`$, parity and direct checks
 
-Anchors: `sec:holo-4d` (Section 4.2) with `eq:W2-uplift` (4.3), `eq:W2-4dred` (4.5), `eq:W2-a0SE` (4.6), `eq:4daction` (4.7) and `eq:W2-4dcoeffs` (4.8); `app:W2-reduction` (Appendix E.2) with `eq:W2-C1` (E.5), `eq:W2-C2` (E.6), `eq:W2-dFident` (E.8), `eq:W2-WdFdF` (E.9), `eq:W2-Gsplit` (E.10), `eq:W2-Phi` (E.12); `app:W2-Dterm` (Appendix E.3) with `eq:W2-LD` (E.13), `eq:W2-F4` (E.14) and its paragraph *Parity*; `app:W2-SE` (Appendix E.4) with `tab:W2-SE7` (Table 4); the symmetry of the action in `sec:W1-classes` (Section 2.3). The numbers in parentheses are those of the present build of the paper and may change with pagination. The TeX labels are stable.
+Anchors: `sec:holo-FR` (Section 4.1) with `eq:W2-FRdensity` (4.1) and `eq:FRvalues` (4.2); `sec:holo-4d` (Section 4.2) with `eq:W2-uplift` (4.3), `eq:W2-4dred` (4.5), `eq:W2-a0SE` (4.6), `eq:4daction` (4.7) and `eq:W2-4dcoeffs` (4.8); `app:W2-reduction` (Appendix E.2) with `eq:W2-4dcomponents` (E.3), `eq:W2-C1` (E.5), `eq:W2-C2` (E.6), `eq:W2-dFident` (E.8), `eq:W2-WdFdF` (E.9), `eq:W2-Gsplit` (E.10), `eq:W2-Phi` (E.12); `app:W2-Dterm` (Appendix E.3) with `eq:W2-LD` (E.13), `eq:W2-F4` (E.14) and its paragraph *Parity*; `app:W2-SE` (Appendix E.4) with `tab:W2-SE7` (Table 4); the symmetry of the action in `sec:W1-classes` (Section 2.3). The numbers in parentheses are those of the present build of the paper and may change with pagination. The TeX labels are stable.
 
-**Claim.** On the uplift `eq:W2-uplift` of any solution of minimal gauged supergravity, the order-$`\ell_p^6`$ bosonic action reduces, modulo total derivatives and the two-derivative field equations, to `eq:4daction`: the shift of the two-derivative action, the two BCHR invariants with the coefficients `eq:W2-4dcoeffs`, and $`-K S_D`$ with the complete on-shell $`D`$-term `eq:W2-LD`. The reduced density contains no pseudoscalar: a reflection of the four-dimensional spacetime lifts to eleven-dimensional parity with $`A_3\to-A_3`$, under which every term of the action is invariant, so the 58 pseudoscalar coefficients vanish at every point, before any integration by parts.
+**Claim.** If the corrected four-dimensional theory is supersymmetric, the reduction on solutions without graviphoton, $`F=0`$, fixes all its coefficients, and the order-$`\ell_p^6`$ bosonic action on the uplift `eq:W2-uplift` of any solution of minimal gauged supergravity is `eq:4daction`: the shift of the two-derivative action, the two BCHR invariants with the coefficients `eq:W2-4dcoeffs`, and $`-K S_D`$ with the complete on-shell $`D`$-term `eq:W2-LD`. We have tested the assumption of supersymmetry by evaluating the complete action, including $`A_3\wedge X_8`$, on uplifts with $`F\neq0`$ and comparing it with the supersymmetric prediction through eight fields. The stored evaluations of that comparison are not distributed with this package (see *The test of four-dimensional supersymmetry* below). In that comparison the reduced density contains no pseudoscalar: a reflection of the four-dimensional spacetime lifts to eleven-dimensional parity with $`A_3\to-A_3`$, under which every term of the action is invariant, so the 58 pseudoscalar coefficients vanish at every point, before any integration by parts.
 
-**Coverage: partial.** This package contains the parts of the argument that start from the action and the uplift alone:
+**Coverage.** This package contains the parts of the argument that start from the action and the uplift alone:
 
+- **The action from $`F=0`$** (fully tested): under the assumption of supersymmetry, the coefficients of `eq:4daction` from the action on products of an Einstein four-manifold and a Sasaki–Einstein $`X_7`$, with the programs of Sections 4.1 and 4.2. See the next section.
 - **A. Parity** (the paragraph *Parity* of E.3 and the corresponding paragraph of Section 4.2): every monomial of the action is parity invariant; the uplift of reflected four-dimensional data is the eleven-dimensional parity image, exactly; the four-dimensional contractions split into 67 scalars and 58 pseudoscalars, and the predicted density $`P`$ is a scalar.
-- **B. Direct checks of the reduction**: the uplift solves the eleven-dimensional field equations, the four-dimensional identities used in the fits, the whole action on $`\mathrm{AdS}_4\times S^7`$ equals $`a_0=31104`$, and (optional, slow) $`a_0`$, $`a_2`$ of `eq:W2-a0SE` and the entries of `tab:W2-SE7` on five homogeneous Sasaki–Einstein manifolds.
+- **B. Direct checks of the reduction**: the uplift solves the eleven-dimensional field equations, the four-dimensional identities used in the fits, the whole action on $`\mathrm{AdS}_4\times S^7`$ equals $`a_0=31104`$, and (optional, slow) the whole action at the uplifted point of five homogeneous Sasaki–Einstein manifolds, which equals $`a_0`$ of `eq:W2-a0SE`.
 
-**Not included: C. the fits.** The rank-67 fit of the scalar coefficients, the joint kernel with both parities (ranks 67, 58, 105), the explicit current that makes the difference with $`P`$ a total derivative, the comparison at the holdout primes, the chiral test and the graviphoton sector on curved Sasaki–Einstein manifolds replay stored evaluations of the action at many points. These evaluations are not distributed with this package, so none of these steps can be rerun from it. What they established is summarized under *The fits* below; it is not checked here.
+**Not included: C. the test of four-dimensional supersymmetry.** The rank-67 fit of the scalar coefficients, the joint kernel with both parities (ranks 67, 58, 105), the explicit current that makes the difference with $`P`$ a total derivative, the comparison at the holdout primes, the chiral test and the graviphoton sector on curved Sasaki–Einstein manifolds replay stored evaluations of the action at many points. These evaluations are not distributed with this package, so none of these steps can be rerun from it. What they established is summarized under *The test of four-dimensional supersymmetry* below; it is not checked here.
 
-## Commands
+## The action from $`F=0`$, assuming supersymmetry in four dimensions
+
+**The assumption.** The corrected theory is minimal gauged supergravity whose action, on shell and modulo total derivatives, is a combination of the supersymmetric invariants of `eq:4daction`: the two-derivative action with $`1/(16\pi G_N)`$ shifted by $`\delta n`$, the Weyl-squared and Gauss–Bonnet invariants $`S_{W^2}`$ and $`S_\text{GB}`$ of BCHR (`eq:W2-4dcomponents`), and the eight-derivative invariant $`S_D`$, normalized so that its gravitational density is $`96\,L^4(W^+)^2(W^-)^2`$. Supersymmetry fixes the graviphoton couplings of each invariant (for $`S_D`$, `eq:W2-LD`), so only their coefficients are unknown. That no further invariant contributes, in particular none that vanishes at $`F=0`$, is part of the assumption.
+
+**The reduction at $`F=0`$.** For $`F=0`$ the uplift `eq:W2-uplift` is the product of an Einstein metric $`g_4`$ with $`R_{\mu\nu}=-3g_{\mu\nu}/L^2`$ and $`X_7`$, with $`G_4=3\,\mathrm{vol}_4/L`$: a background with parallel flux of Section 4.1. On it only six classes of the action survive, and they reduce to `eq:W2-FRdensity`. Setting $`\varrho=-1/(4L^2)`$ there gives the local correction `eq:W2-4dred`,
+
+```math
+\delta I=-K\int\mathrm d^4x\sqrt{g_4}\,\Big[a_0L^{-4}+a_2\,W^2+96\,L^4\,(W^+)^2(W^-)^2\Big]\,,\qquad
+a_0=31104-864\,L^4W_7^2-288\,L^6L_3(W_7)\,,\qquad a_2=3456+48\,L^4W_7^2\,,
+```
+
+with the internal Weyl tensor $`W_7`$ at radius $`2L`$ and its invariants averaged over $`X_7`$. In units of $`L=1`$ the terms of `eq:W2-FRdensity` give $`7962624\,\varrho^4=31104`$, $`-13824\,\varrho^2W_7^2=-864\,W_7^2`$, $`1152\,\varrho L_3=-288\,L_3`$, $`55296\,\varrho^2W_4^2=3456\,W_4^2`$ and $`48\,W_4^2W_7^2`$; $`t_8t_8W_7^4`$ vanishes on the Bochner tensor of a Kähler–Einstein base, and $`t_8t_8W_4^4=96\,(W^+)^2(W^-)^2`$. No other class contributes a term quartic in $`W_4`$: only $`t_8t_8R^4`$ and $`E`$ have four curvatures, and $`E`$ vanishes when all of them are four-dimensional, since it antisymmetrizes eight indices. At $`F=0`$ the Chern–Simons term adds no local density; it shifts the M2-brane charge (Section 4.3 and the guide `../4.3-ensembles`).
+
+**Matching.** On an Einstein metric with $`F=0`$ the densities of $`S_{W^2}`$, $`S_\text{GB}`$, of the shift $`\delta n`$ and of $`S_D`$ are $`W^2`$, $`W^2+24/L^4`$, $`6\,\delta n/L^2`$ and $`96\,L^4(W^+)^2(W^-)^2`$. Writing the coefficients of the two BCHR invariants as $`c_1-c_2`$ and $`c_2`$ and comparing with $`\delta I`$ gives `eq:W2-4dcoeffs` and the coefficient of $`S_D`$,
+
+```math
+c_1=-a_2K\,,\qquad \frac{6\,\delta n}{L^2}+\frac{24\,c_2}{L^4}=-\frac{a_0K}{L^4}\,,\qquad S_4\supset-K\,S_D\,.
+```
+
+Only $`L^2\delta n+4c_2=-a_0K/6`$ is fixed, because $`S_\text{GB}-S_{W^2}`$ is four times the two-derivative density on shell, also for $`F\neq0`$ (E.2). With the normalizations of `../../README.md`, $`b_1T_{M2}=\pi^2\ell_p^6/(18432\cdot2\kappa_{11}^2)`$, $`2\kappa_{11}^2=(2\pi)^8\ell_p^9`$ and $`\mathrm{Vol}(S^7)=\pi^4/3`$, the constant $`K=b_1T_{M2}\,\mathrm{Vol}(X_7)(2L)^7/L^4`$ is $`K=\mathcal V(L/\ell_p)^3/(110592\,\pi^2)`$ with $`\mathcal V=\mathrm{Vol}(X_7)/\mathrm{Vol}(S^7)`$; `scripts/fourd/mu_conversions.py` (guide `../4.3-ensembles`) uses this value. All coefficients of `eq:4daction` are thus fixed by $`a_0`$, $`a_2`$ and the normalization of the quartic Weyl term, and every graviphoton coupling of the action follows from supersymmetry.
+
+**Commands.** From `verification/`, after the setup of `../../README.md`:
+
+```sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/flux/fr_split.py      # F1, F2: 18 checks, 17 s, 35 MB
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/flux/check_flux.py    # F1, F3: 19 checks, 15 s, 24 MB
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/flux/weyl96.py        # F4: 12 checks, 4 s, 35 MB
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/fourd/se7.py          # F3: 82 claims, 252 s, 67 MB
+```
+
+Times and peak memory were measured on one core of an Apple M1 Max under `nice -n 19`. The first three programs are described in full in the guide `../4.1-freund-rubin`, which also gives their complete expected output.
+
+| step | class | program, check | first input | output | reference | tolerance | control |
+|---|---|---|---|---|---|---|---|
+| F1. Classes that survive | action | `fr_split.py`, first 9 checks; `check_flux.py`, "odd densities on closed simple flux" | the operator files of `input/action/` | the 9 classes with $`\nabla G_4`$ vanish, since $`\nabla G_4=0`$ at $`F=0`$, and so do the parity-odd classes on this flux; $`t_8t_8R^4`$, $`E`$, $`G^2R^3`$, $`G^4R^2`$, $`G^6R`$, $`G^8`$ remain | E.1 | exact (a count) | as in the guide `../4.1-freund-rubin`, step 1 |
+| F2. $`a_0`$ and $`a_2`$ on $`S^7/\mathbb Z_k`$ | action | `fr_split.py`, "totals 31104, 3456, -864" (two independent methods) | the six classes with their weights | $`a_0=31104`$, $`a_2=3456`$ | `eq:FRvalues`; `eq:W2-a0SE` at $`W_7=0`$ | exact | the total without $`G^8`$ |
+| F3. Dependence on $`X_7`$ | action, then formula | `check_flux.py`, "Einstein product s=1, -2, 3"; `se7.py` | the six classes; the structure constants of $`S^7`$, $`V^{5,2}`$, $`Q^{1,1,1}`$, $`M^{1,1,1}`$, $`N^{0,1,0}`$ | `eq:W2-FRdensity` as a polynomial in $`(W_4,W_7)`$, hence $`a_0`$ and $`a_2`$ of `eq:W2-a0SE` (arithmetic above); on the five spaces the internal Weyl tensor of the uplift is $`\mathsf B/4`$, with $`\mathsf B`$ the Bochner tensor of the base, $`t_8t_8\mathsf B^4=0`$, and $`a_0`$ of `eq:W2-a0SE` equals the Freund–Rubin formula on the uplift; the printed $`a_2=3456+3\lvert\mathsf B\rvert^2`$ is `eq:W2-a0SE` evaluated, not an independent check | `eq:W2-a0SE`, `tab:W2-SE7` | exact | the coefficient of $`L_3`$; $`-55\lvert\mathsf B\rvert^2`$ for $`-54\lvert\mathsf B\rvert^2`$ |
+| F4. The quartic Weyl term | action | `weyl96.py` | `t8t8R4.txt` | $`t_8t_8W^4=96\,(W^+)^2(W^-)^2`$ for generic four-dimensional Weyl tensors, and agreement with the trace formula for $`t_8`$ | `eq:W2-4dred` | exact | 95 in place of 96 |
+| F5. Coefficients of `eq:4daction` | formula | none (the matching above) | F2–F4; the on-shell densities of E.2 | `eq:W2-4dcoeffs` and the coefficient $`-K`$ of $`S_D`$ | `eq:W2-4dcoeffs` | — | — |
+
+Expected output: `fr_split.py` ends with the line `total              31104           3456           -864` of its table and `18/18 checks passed`; `check_flux.py` prints `PASS Einstein product s=1 residual 0 control -3317760` (and the same for $`s=-2,3`$) and ends with `19/19 checks passed`; `weyl96.py` prints `t8t8W^4/(W+^2 W-^2) = 96` for each random Weyl tensor and ends with `12/12 checks passed`; `se7.py` prints a table of the five spaces whose columns `a_0` and `a_2` are 31104, 3456 ($`S^7`$), 34944, 4096 ($`V^{5,2}`$), −17280, 4608 ($`Q^{1,1,1}`$), 10368, 4096 ($`M^{1,1,1}`$) and 10368, 4608 ($`N^{0,1,0}`$), and ends with `82 passed, 0 failed`.
+
+## Parity and direct checks: commands
 
 From `verification/`, after the setup of `../../README.md` (`python3 setup_action.py`). Python 3.9 or later with NumPy and SymPy (tested: CPython 3.9.6, NumPy 2.0.2, SymPy 1.14.0). Each program runs in its own process on one thread:
 
@@ -29,13 +72,12 @@ Optional, longer commands (not rerun for this package; the times are those of th
 ```sh
 OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/fourd/check_fourd.py                 # fast claims only, about 35 s, 0.1 GB
 OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/fourd/parity/reflect.py --configs s7:1,s7:2,s7:3,se7:1 --full s7:1   # about 20 min, 1.7 GB
-OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/fourd/se7.py                         # 82 claims, about 4.5 min, 0.07 GB
 OPENBLAS_NUM_THREADS=1 .venv/bin/python -E -s -B scripts/fourd/se7.py --slow                  # 92 claims, about 5.6 min, 1.7 GB
 ```
 
 `check_fourd.py --fit` and `--closure` replay stored evaluations; in this package they stop with a message before any check.
 
-## What is computed, step by step
+## Parity and direct checks: what is computed
 
 Conventions are those of `scripts/fourd/geometry.py`: Lorentzian signature with $`\eta=\mathrm{diag}(-1,1,1,1)`$, $`\varepsilon_{0123}=+1`$ in an oriented orthonormal frame, $`\star X_{ab}=\tfrac12\varepsilon_{ab}{}^{cd}X_{cd}`$, $`L=1`$, and the action in the conventions of the derivation (`input/action/`). The uplift is evaluated with the signs `points.SIGNS` $`=(s_G,s_T,s_A,s_J)=(1,1,-1,1)`$, i.e. $`G_4=3\,\mathrm{vol}_4+2J\wedge\star_4F`$ and fibre form $`\mathrm d y+2\sigma-A/2`$; this is `eq:W2-uplift` after $`A\to-A`$, which maps solutions to solutions, and the parity argument treats both signs of $`A`$ alike. A configuration is a point of four-dimensional spacetime with data $`J=(W,F,T=\nabla F)`$ in Riemann normal coordinates: $`W`$ a Weyl tensor, $`F`$ a two-form, $`T`$ subject to the Maxwell equation and the Bianchi identity, the Ricci tensor fixed by the Einstein equation, and on curved $`X_7`$ a Bochner tensor added to the curvature of $`\mathbb{CP}^3`$. All arithmetic is exact: fractions, or integers modulo the prime $`p=699961`$, where a check passes only if the residual vanishes identically.
 
@@ -67,7 +109,7 @@ The parity argument concerns the local functional. It does not constrain terms t
 - $`P`$ uses the on-shell forms of the BCHR densities (E.2) and the reductions $`\Box F_{ab}=-4F_{ab}-W_{abcd}F^{cd}`$ and $`\nabla^aW_{abcd}=\tfrac14(\nabla_cT_{bd}-\nabla_dT_{bc})`$ (`mixed/target.py`).
 - The integrations by parts of part C use the differentiated field equations, including the sourced second Bianchi identity.
 
-## Expected output
+## Parity and direct checks: expected output
 
 `audit_classes.py`: a table of the 17 classes (monomials, $`b`$, $`e`$, weight 8, sign 1, closed), `1637 monomials in 17 files`, 19 PASS (17 classes, 2 controls), `19 PASS, 0 FAIL`.
 
@@ -101,26 +143,28 @@ NOT RUN  Q3 phi and its odd coefficients: needs the Chern-Simons pieces data/R5/
 7 PASS, 0 FAIL, 1 NOT RUN (58 s)
 ```
 
-## The fits (not included in this package)
+## The test of four-dimensional supersymmetry (not included in this package)
 
-The scalar coefficients of $`\mathcal L_\text{red}`$ were obtained by evaluating all 15 classes at many configurations, each at three primes (699817, 699953, 699961), and by the Chern–Simons pieces at the same configurations. In the conventions above:
+The paper does not assume that the reduced theory is supersymmetric. We tested this by evaluating the complete action, including $`A_3\wedge X_8`$, on the uplift of generic solutions with $`F\neq0`$, and comparing the result with the supersymmetric prediction $`P`$ of the section *The action from $`F=0`$*, modulo total derivatives and the two-derivative field equations, at every number of fields up to eight. The prediction passes: the coefficients of the graviphoton terms that supersymmetry ties to $`a_0`$ and $`a_2`$ come out as predicted, $`\alpha=a_0/24-a_2=-2160`$ and $`\gamma=0`$ in `eq:W2-C1` and `eq:W2-C2`; the couplings of two gravitons to two graviphotons have the normalization of $`S_D`$ fixed by the quartic Weyl term, which leaves no room for the chiral invariant $`\int\mathrm d^4\theta\,(\mathbb W^2)^2/X^2`$; and the four-photon terms and every one of the eleven coefficients of `eq:W2-LD` agree. The comparison rests on about two thousand evaluations of the action at single points, modulo three primes, together with the Chern–Simons pieces at the same points. These stored evaluations are not distributed with this package, so the comparison cannot be rerun from it; parts A and B above check those of its ingredients that need no stored evaluations. In the conventions of parts A and B:
 
 - **The fit.** With the 67 scalar contractions, 274 equations from the field-counting grids (configurations 1–6), the configurations with $`W=0`$ (1–40) and the $`\lambda`$-scans (1–12) have rank 67 and are consistent at each prime.
 - **Both parities.** With the 58 pseudoscalars added, the scalar block has rank 67 and the pseudoscalar block rank 58, each of full column rank, but their union has rank 105 of 125. The column spaces meet in $`67+58-105=20`$ dimensions, so the joint kernel has dimension 20, and every null vector changes scalar and pseudoscalar coefficients together. The kernel lies in $`W^2(\nabla F)^2`$, $`W\!F^2(\nabla F)^2`$, $`W^3F^2`$ and $`W^2F^4`$. With the pseudoscalar coefficients set to zero, as part A requires, the system has rank 67 again, is consistent, and gives the scalar fit.
 - **The comparison with $`P`$.** Divergences of 126 currents built from $`W,\nabla W,F,\nabla F,\nabla^2F`$, with the differentiated field equations imposed, span 11 relations among the 67 scalars. At each of the three primes the difference $`\mathcal L_\text{red}+\mathcal L_{A_3\wedge X_8}-P`$ lies in their span at every number of fields from two to eight, and the corresponding current was evaluated on twelve fresh configurations. Changing any one of the eleven coefficients of `eq:W2-LD` by one spoils the agreement. At three further primes, which entered no fit, the stored $`\lambda`$-scans satisfy the identity.
+- **One chirality.** With $`W`$, $`F`$ and $`\nabla F`$ all of one chirality, the reduction equals $`31104+3456\,W^2-2160\,F^2`$ modulo total derivatives through degree seven, as the prediction requires (E.3, paragraph *The restriction to one chirality*, with its qualification on the coefficient of $`\int\mathrm d^4\theta\,(\mathbb W^2)^3/X^4`$).
 - **Curved $`X_7`$.** On $`V^{5,2}`$, $`Q^{1,1,1}`$, $`M^{1,1,1}`$, $`N^{0,1,0}`$ and a random Bochner tensor, the difference from $`S^7`$ of the whole action and of $`A_3\wedge X_8`$ gives the table of E.4 and `tab:W2-defects`.
 
 These are modular results without a rational reconstruction of all coefficients, as stated in Section 4.2 and E.3. None of them can be rerun from this package.
 
 ## Limits
 
+- The section *The action from $`F=0`$* assumes that the corrected four-dimensional theory is supersymmetric, with the invariants listed there. The test of this assumption (part C) is not rerun here.
 - First order in $`\ell_p^6`$, on the two-derivative uplift. Agreement of on-shell actions does not establish a consistent truncation of the corrected field equations, or that the corrections do not source massive Kaluza–Klein modes.
 - Part A tests the ingredients of an analytic argument at sample configurations (`s7:1` with the reflection of $`x^1`$ in the commands above) and at six random points. The argument holds for every Sasaki–Einstein $`X_7`$; the configurations tested here are on the round $`S^7`$, plus one with a Bochner tensor in the optional full run.
 - Q3 of step A3, the Chern–Simons primitive, is not run (the stored pieces are not distributed). U4 of step A2 tests the transformation of the Chern–Simons pieces at the point directly.
 - The scalar coefficients, the comparison with $`P`$ and the extension to curved $`X_7`$ (part C) are not checked here.
 - Global torsion, flat three-form potentials, inner boundaries and the corrected uplift are outside the scope of these checks.
-- B2 checks the vacuum constant only. The coefficients $`a_2`$ and the curvature dependence of $`a_0`$ follow in `se7.py` (B3) and in the guide `../4.1-freund-rubin`.
+- B2 checks the vacuum constant only. The coefficients $`a_2`$ and the curvature dependence of $`a_0`$ follow in the section *The action from $`F=0`$* (steps F2–F3, with `se7.py` run there) and in the guide `../4.1-freund-rubin`.
 
 ## Files
 
-`scripts/fourd/`: `check_fourd.py` (B1, B2), `se7.py` (B3), `fourfield.py` (contractions mod $`p`$, ranks and kernels), `chiral_fit.py`, `chiral_jets.py` (helpers imported by `mixed/`); `parity/audit_classes.py` (A1), `parity/reflect.py` (A2), `parity/pointwise4d.py` (A3); `mixed/common.py` (density types, contraction bases, generic on-shell data), `mixed/target.py` ($`P`$), `mixed/cs_fit.py`, `mixed/data_fit.py` (imported by `pointwise4d.py`; their fits need the stored evaluations). The shared modules `evaluate.py`, `geometry.py`, `cs.py`, `points.py`, `fit.py`, `fourd.py` and `../flux/weyl96.py` are described in `../../README.md`. No data files.
+`scripts/flux/`: `fr_split.py` (F1, F2), `check_flux.py` (F1, F3), `weyl96.py` (F4), described in the guide `../4.1-freund-rubin`. `scripts/fourd/`: `check_fourd.py` (B1, B2), `se7.py` (F3, B3), `fourfield.py` (contractions mod $`p`$, ranks and kernels), `chiral_fit.py`, `chiral_jets.py` (helpers imported by `mixed/`); `parity/audit_classes.py` (A1), `parity/reflect.py` (A2), `parity/pointwise4d.py` (A3); `mixed/common.py` (density types, contraction bases, generic on-shell data), `mixed/target.py` ($`P`$), `mixed/cs_fit.py`, `mixed/data_fit.py` (imported by `pointwise4d.py`; their fits need the stored evaluations). The shared modules `evaluate.py`, `geometry.py`, `cs.py`, `points.py`, `fit.py`, `fourd.py` and `../flux/weyl96.py` are described in `../../README.md`. No data files.

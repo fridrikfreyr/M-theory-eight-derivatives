@@ -21,10 +21,9 @@ To check the action conventions with Python 3, run `python3 tools/convention.py 
 
 ## Planned additions
 
-The complete action is available in [action/](action/). We plan to extend the verification package in two directions.
+The complete action is available in [action/](action/). We plan to extend the verification package with the real-mass deformations (§4.4 and Appendix E): we plan to add the 85 quadrature records for the one-scalar solution so that readers can repeat the sum that gives the gravitational correction to the free energy.
 
-- **Four-dimensional reduction (§4.2 and Appendix E).** We plan to add the data and scripts needed to repeat the fit of the local couplings and check how parity fixes the remaining ambiguity.
-- **Real-mass deformations (§4.4 and Appendix E).** We plan to add the 85 quadrature records for the one-scalar solution so that readers can repeat the sum that gives the gravitational correction to the free energy.
+The four-dimensional action of §4.2 is derived in the [verification package](verification/04-holography/4.2-minimal/README.md) from the action on solutions without graviphoton, assuming that the four-dimensional theory is supersymmetric. We have tested this assumption by comparing the complete reduced action with the supersymmetric prediction; the stored evaluations of the action used in that comparison are not part of this repository.
 
 The [verification guide](verification/README.md) lists which results can already be computed from the action, which checks use stored numerical data and which calculations are still missing.
 

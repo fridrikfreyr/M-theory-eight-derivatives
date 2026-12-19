@@ -102,6 +102,7 @@ The commands below run in a few minutes or less. Longer commands follow in the n
 |---|---|---|---|---|
 | §2.2, `eq:X8` | [4.1](04-holography/4.1-freund-rubin/README.md), *Related checks* | `flux/x8_sign.py` (7 s, 16 MB) | formula | fully tested |
 | §4.1, E.1 | [4.1](04-holography/4.1-freund-rubin/README.md) | `flux/fr_split.py` (17 s); `flux/check_flux.py` (16 s); `flux/weyl96.py` (4 s); `flux/shifted_table.py` (0.1 s) | action | fully tested |
+| §4.2, `eq:4daction` from $`F=0`$ | [4.2](04-holography/4.2-minimal/README.md), *The action from $`F=0`$* | `flux/fr_split.py` (17 s); `flux/check_flux.py` (15 s); `flux/weyl96.py` (4 s); `fourd/se7.py` (252 s, 67 MB) | action, formula | fully tested |
 | §4.2, E.2–E.4 | [4.2](04-holography/4.2-minimal/README.md) | `fourd/parity/audit_classes.py` (0.2 s); `fourd/check_fourd.py --slow` (39 s, 1.7 GB) | action, formula | fully tested |
 | | | `fourd/parity/pointwise4d.py` (58 s, 52 MB): 7 checks pass, check Q3 is not run and the exit status is 3 | formula | partially tested |
 | | | `fourd/parity/reflect.py --configs s7:1 --axes 1` (112 s, 1.7 GB) | formula, action | partially tested (one configuration, one reflection) |
@@ -136,7 +137,7 @@ Sections 2 and 3 and Appendices B and C describe how the action was determined. 
 | `recast/check_parallel.py [2097097]` | 4.1 | about 6 min per prime, 0.16 GB | previously validated |
 | `flux/certificate.py` (writes `runs/R1/flux/`) | 4.1 | about 20 s, 84 MB | previously validated |
 | `fourd/check_fourd.py` (without `--slow`) | 4.2 | about 35 s, 0.1 GB | a subset of `--slow`, which is fully tested |
-| `fourd/se7.py`; `fourd/se7.py --slow` | 4.2, 4.3 | about 4.5 min, 0.07 GB; about 5.6 min, 1.7 GB | previously validated |
+| `fourd/se7.py --slow` | 4.2, 4.3 | about 5.6 min, 1.7 GB | previously validated (`fourd/se7.py` without `--slow` is fully tested, see the row for `eq:4daction` above) |
 | `fourd/parity/reflect.py --configs s7:1,s7:2,s7:3,se7:1 --full s7:1` | 4.2 | about 20 min, 1.7 GB | previously validated |
 | `fourd/n010_flux.py` | 4.3 | about 72 s, 0.53 GB | previously validated (`--exact-only` fully tested) |
 | `wolframscript -file scripts/fourd/saddles.wls` (Mathematica) | 4.3 | about 456 s, 0.3 GB | previously validated |
@@ -171,7 +172,7 @@ The guides list, under *Limits* or *Not covered*, the statements of their sectio
 
 - the wrapped M5-branes of Sections 4.6–4.7 and Appendix E.8;
 - the transgression terms of Appendix E.5;
-- the fits of Section 4.2 and Appendices E.2–E.4, which need stored evaluations of the action at many points;
+- the test of four-dimensional supersymmetry in Section 4.2 and Appendices E.2–E.4 (the fits of the reduced action with $`F\neq0`$), which needs stored evaluations of the action at many points; the four-dimensional action itself follows, assuming supersymmetry, from the checks of the row *`eq:4daction` from $`F=0`$*;
 - the integral over the uplift with two equal masses in Section 4.4;
 - the thermal free energies of Kerr–$`\mathrm{AdS}_4`$ and Kerr–Newman–$`\mathrm{AdS}_4`$, $`\mathrm{AdS}_5`$, Kerr–$`\mathrm{AdS}_7`$ and the other branes of Appendix F.6;
 - the exterior integral behind `eq:W3-GqRN`;
